@@ -8,10 +8,6 @@
 ### Gameboy Advance
 ### DS
 ### 3DS
-## Playstation
-### Playstation 1
-### Playstation 2
-### Playstation 3
 ## Xbox
 ### Xbox
 ### Xbox 360
