@@ -42,6 +42,7 @@
 * Super Mario 64 (Available in Super Mario 3D All-Stars, which is no longer available on the eShop)
 * [Turok: Dinosaur Hunter](https://www.nintendo.com/store/products/turok-switch/)
 * [Turok 2: Seeds of Evil](https://www.nintendo.com/store/products/turok-2-seeds-of-evil-switch/)
+
 Games that were ported to both N64 and Switch:
 * [Duke Nukem 64](https://www.nintendo.com/store/products/duke-nukem-3d-20th-anniversary-world-tour-switch/)
 ### GameCube
