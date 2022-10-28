@@ -35,7 +35,7 @@
 
 **Available outside Nintendo Switch Online**
 * [Doom 64](https://www.nintendo.com/store/products/doom-64-switch/)
-* [Glover]
+* Glover
 * [Quake 64](https://www.nintendo.com/store/products/quake-switch/) (Expansion within Quake)
 * [Shadow Man](https://www.nintendo.com/store/products/shadow-man-remastered-switch/)
 * [Star Wars Episode I: Racer](https://www.nintendo.com/store/products/star-wars-episode-i-racer-switch/)
