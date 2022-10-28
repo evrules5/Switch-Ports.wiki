@@ -19,6 +19,7 @@
 * Spyro the Dragon 1, 2 and 3
 * Suikoden I and II
 * Tony Hawk’s Pro Skater 1 and 2
+
 Games that were ported to PS1 and Switch:
 * Doom
 * Duke Nukem 3D
