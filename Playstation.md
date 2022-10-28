@@ -1,24 +1,35 @@
 ### Playstation 1
 * Chrono Cross
-* Crash Bandicoot 1, 2 and 3
+* Crash Bandicoot 1
+* Crash Bandicoot 2: Cortex Strikes Back
+* Crash Bandicoot Warped
 * Crash Team Racing
-* Final Fantasy VII, VIII and IX
+* Final Fantasy VII
+* Final Fantasy VIII
+* Final Fantasy IX
 * Guilty Gear
 * Grandia
 * Klonoa: Door to Phantomile
 * Legend of Mana
 * Mega Man 8
-* Mega Man X4, X5 and X6
-* Monster Rancher 1 and 2
+* Mega Man X4
+* Mega Man X5
+* Mega Man X6
+* Monster Rancher 1
+* Monster Rancher 2
 * moon
 * PAC-MAN WORLD
 * PowerSlave/Exhumed
 * Resident Evil
 * Shadow Man
 * Star Ocean
-* Spyro the Dragon 1, 2 and 3
-* Suikoden I and II
-* Tony Hawk’s Pro Skater 1 and 2
+* Spyro the Dragon 1
+* Spyro 2: Ripto's Rage/Gateway to Glimmer
+* Spyro: Year of the Dragon
+* Suikoden I
+* Suikoden II
+* Tony Hawk’s Pro Skater 1
+* Tony Hawk's Pro Skater 2
 
 Games that were ported to PS1 and Switch:
 * Doom
