@@ -11,8 +11,3 @@
 ## Xbox
 ### Xbox
 ### Xbox 360
-## Sega
-### Master System
-### Mega Drive/Genesis
-### Saturn
-### Dreamcast
