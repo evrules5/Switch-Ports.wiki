@@ -1,8 +1,8 @@
 ### Playstation 1
-[* Chrono Cross](https://www.nintendo.com/store/products/chrono-cross-the-radical-dreamers-edition-switch/)
-[* Crash Bandicoot 1
-* Crash Bandicoot 2: Cortex Strikes Back
-* Crash Bandicoot Warped](https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/)
+* [Chrono Cross](https://www.nintendo.com/store/products/chrono-cross-the-radical-dreamers-edition-switch/)
+* [Crash Bandicoot 1](https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/)
+* [Crash Bandicoot 2: Cortex Strikes Back](https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/)
+* [Crash Bandicoot Warped(https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/)
 * Crash Team Racing
 * Final Fantasy VII
 * Final Fantasy VIII
