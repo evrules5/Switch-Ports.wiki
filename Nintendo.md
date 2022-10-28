@@ -26,7 +26,7 @@
 * [Lego City Undercover](https://www.nintendo.com/store/products/lego-city-undercover-switch/)
 * [Mario Kart 8](https://www.nintendo.com/store/products/mario-kart-8-deluxe-switch/)
 * [New Super Mario Bros. U](https://www.nintendo.com/store/products/new-super-mario-bros-u-deluxe-switch/)
-* [New Super Luigi U)(https://www.nintendo.com/store/products/new-super-mario-bros-u-deluxe-switch/)
+* [New Super Luigi U](https://www.nintendo.com/store/products/new-super-mario-bros-u-deluxe-switch/)
 * [Pikmin 3](https://www.nintendo.com/store/products/pikmin-3-deluxe-switch/)
 * [The Pinball Arcade](https://www.nintendo.com/store/products/the-pinball-arcade-switch/)
 * [Pokken Tournament](https://www.nintendo.com/store/products/pokken-tournament-dx-switch/)
