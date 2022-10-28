@@ -39,13 +39,30 @@
 * [Quake 64](https://www.nintendo.com/store/products/quake-switch/) (Expansion within Quake)
 * [Shadow Man](https://www.nintendo.com/store/products/shadow-man-remastered-switch/)
 * [Star Wars Episode I: Racer](https://www.nintendo.com/store/products/star-wars-episode-i-racer-switch/)
-* Super Mario 64 (Available in Super Mario 3D All-Stars, which is no longer available on the eShop)
+* Super Mario 64 (Part of Super Mario 3D All-Stars, which is no longer available on the eShop)
 * [Turok: Dinosaur Hunter](https://www.nintendo.com/store/products/turok-switch/)
 * [Turok 2: Seeds of Evil](https://www.nintendo.com/store/products/turok-2-seeds-of-evil-switch/)
 
 Games that were ported to both N64 and Switch:
 * [Duke Nukem 64](https://www.nintendo.com/store/products/duke-nukem-3d-20th-anniversary-world-tour-switch/)
 ### GameCube
+* [Final Fantasy Crystal Chronicles](https://www.nintendo.com/store/products/final-fantasy-crystal-chronicles-remastered-edition-switch/)
+* [Mr. Driller DrillLand](https://www.nintendo.com/store/products/mr-driller-drillland-switch/)
+* [PAC-MAN VS](https://www.nintendo.com/store/products/namco-museum-switch/)
+* [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
+* [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
+* [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
+* [Sphinx and the Cursed Mummy](https://www.nintendo.com/store/products/sphinx-and-the-cursed-mummy-switch/)
+* [Spongebob Squarepants: Battle for Bikini Botttom](https://www.nintendo.com/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/)
+* [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
+* Super Mario Sunshine (Part of Super Mario 3D All-Stars, which is no longer available on the eShop)
+* [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
+* [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
+* [XIII](https://www.nintendo.com/store/products/xiii-switch/)
+
+Games that were ported to both Gamecube and Switch:
+* [Asterix & Obelix XXL](https://www.nintendo.com/store/products/asterix-and-obelix-xxl-romastered-switch/)
+* [Ikargua](https://www.nintendo.com/store/products/ikaruga-switch/)
 ### Wii
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
