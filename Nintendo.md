@@ -1,6 +1,49 @@
 ### NES
 ### SNES
 ### N64
+**Nintendo Switch Online**
+* 1080° Snowboarding
+* Banjo-Kazooie
+* Custom Robo (JP ONLY)
+* Custom Robo V2 (JP ONLY)
+* Dr. Mario 64 (NTSC/PAL ONLY)
+* Excitebike 64
+* F-Zero X
+* GoldenEye 007
+* Harvest Moon 64 (JP ONLY)
+* Kirby 64: The Crystal Shards
+* The Legend of Zelda: Ocarina of Time
+* The Legend of Zelda: Majora's Mask
+* Mario Golf
+* Mario Kart 64
+* Mario Party
+* Mario Party 2
+* Mario Party 3
+* Mario Tennis
+* Paper Mario
+* Pilotwings 64
+* Pokémon Puzzle League (NTSC/PAL ONLY)
+* Pokémon Snap
+* Pokémon Stadium
+* Pokémon Stadium 2
+* Sin and Punishment
+* Star Fox 64
+* Super Mario 64
+* Wave Race 64
+* WinBack
+* Yoshi's Story
+
+**Available outside Nintendo Switch Online**
+* [Doom 64](https://www.nintendo.com/store/products/doom-64-switch/)
+* [Glover]
+* [Quake 64](https://www.nintendo.com/store/products/quake-switch/) (Expansion within Quake)
+* [Shadow Man](https://www.nintendo.com/store/products/shadow-man-remastered-switch/)
+* [Star Wars Episode I: Racer](https://www.nintendo.com/store/products/star-wars-episode-i-racer-switch/)
+* Super Mario 64 (Available in Super Mario 3D All-Stars, which is no longer available on the eShop)
+* [Turok: Dinosaur Hunter](https://www.nintendo.com/store/products/turok-switch/)
+* [Turok 2: Seeds of Evil](https://www.nintendo.com/store/products/turok-2-seeds-of-evil-switch/)
+
+* [Duke Nukem 64](https://www.nintendo.com/store/products/duke-nukem-3d-20th-anniversary-world-tour-switch/)
 ### GameCube
 ### Wii
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
