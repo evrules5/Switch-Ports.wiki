@@ -26,8 +26,8 @@
 * [Spyro the Dragon 1](https://www.nintendo.com/store/products/spyro-reignited-trilogy-switch/)
 * [Spyro 2: Ripto's Rage/Gateway to Glimmer](https://www.nintendo.com/store/products/spyro-reignited-trilogy-switch/)
 * [Spyro: Year of the Dragon](https://www.nintendo.com/store/products/spyro-reignited-trilogy-switch/)
-* [Suikoden I]
-* [Suikoden II]
+* Suikoden I
+* Suikoden II
 * [Tony Hawk’s Pro Skater 1](https://www.nintendo.com/store/products/tony-hawks-pro-skater-1-and-2-switch/)
 * [Tony Hawk's Pro Skater 2](https://www.nintendo.com/store/products/tony-hawks-pro-skater-1-and-2-switch/)
 
