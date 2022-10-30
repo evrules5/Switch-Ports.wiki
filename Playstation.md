@@ -1,4 +1,6 @@
-### Playstation 1
+<details>
+<summary><h3>Playstation 1</h3></summary>
+
 * [Chrono Cross](https://www.nintendo.com/store/products/chrono-cross-the-radical-dreamers-edition-switch/)
 * [Crash Bandicoot 1](https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/)
 * [Crash Bandicoot 2: Cortex Strikes Back](https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/)
@@ -34,5 +36,14 @@
 Games that were ported to PS1 and Switch:
 * [Doom](https://www.nintendo.com/store/products/doom-switch/)
 * [Duke Nukem 3D](https://www.nintendo.com/store/products/duke-nukem-3d-20th-anniversary-world-tour-switch/)
-### Playstation 2
-### Playstation 3
+</details>
+
+<details>
+<summary><h3>Playstation 2</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>Playstation 3</h3></summary>
+
+</details>
