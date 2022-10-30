@@ -171,6 +171,9 @@
 * [Mega Man X](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
 * [Mega Man X2](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
 * [Mega Man X3](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
+* [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/) (Based on the PS2 remake)
+* [Romancing SaGa 2](https://www.nintendo.com/store/products/romancing-saga-2-switch/)
+* [Romancing SaGa 3](https://www.nintendo.com/store/products/romancing-saga-3-switch/)
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
@@ -294,6 +297,9 @@ NOTE: The below handhelds currently do not have in depth lists
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Final Fantasy Adventure](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+* [The Final Fantasy Legend](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
+* [The Final Fantasy Legend II](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
+* [The Final Fantasy Legend III](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 </details>
 
