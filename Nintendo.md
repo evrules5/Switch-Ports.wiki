@@ -1,6 +1,26 @@
-### NES
-### SNES
-### N64
+<details>
+<summary><h3>NES</h3></summary>
+
+**Nintendo Switch Online**
+
+
+**Available Outside Nintendo Switch Online**
+
+</details>
+
+<details>
+<summary><h3>SNES</h3></summary>
+
+**Nintendo Switch Online**
+
+
+**Available Outside Nintendo Switch Online**
+
+</details>
+
+<details>
+<summary><h3>N64</h3></summary>
+
 **Nintendo Switch Online**
 * 1080° Snowboarding
 * Banjo-Kazooie
@@ -45,7 +65,11 @@
 
 Games that were ported to both N64 and Switch:
 * [Duke Nukem 64](https://www.nintendo.com/store/products/duke-nukem-3d-20th-anniversary-world-tour-switch/)
-### GameCube
+</details>
+
+<details>
+<summary><h3>GameCube</h3></summary>
+
 * [Final Fantasy Crystal Chronicles](https://www.nintendo.com/store/products/final-fantasy-crystal-chronicles-remastered-edition-switch/)
 * [Mr. Driller DrillLand](https://www.nintendo.com/store/products/mr-driller-drillland-switch/)
 * [PAC-MAN VS](https://www.nintendo.com/store/products/namco-museum-switch/)
@@ -63,7 +87,11 @@ Games that were ported to both N64 and Switch:
 Games that were ported to both Gamecube and Switch:
 * [Asterix & Obelix XXL](https://www.nintendo.com/store/products/asterix-and-obelix-xxl-romastered-switch/)
 * [Ikargua](https://www.nintendo.com/store/products/ikaruga-switch/)
-### Wii
+</details>
+
+<details>
+<summary><h3>Wii</h3></summary>
+
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
 * [Go Vacation](https://www.nintendo.com/store/products/go-vacation-switch/)
@@ -77,7 +105,11 @@ Games that were ported to both Gamecube and Switch:
 * Super Mario Galaxy (Part of Super Mario 3D All-Stars, which is no longer available on the eShop)
 * [Super Monkey Ball: Banana Blitz](https://www.nintendo.com/store/products/super-monkey-ball-banana-blitz-hd-switch/)
 * [Xenoblade Chronicles](https://www.nintendo.com/store/products/xenoblade-chronicles-definitive-edition-switch/)
-### Wii U
+</details>
+
+<details>
+<summary><h3>Wii U</h3></summary>
+
 * [Bayonetta 2](https://www.nintendo.com/store/products/bayonetta-2-switch/)
 * [Captain Toad: Treasure Tracker](https://www.nintendo.com/store/products/captain-toad-treasure-tracker-switch/)
 * [Donkey Kong Country: Tropical Freeze](https://www.nintendo.com/store/products/donkey-kong-country-tropical-freeze-switch/)
@@ -94,7 +126,25 @@ Games that were ported to both Gamecube and Switch:
 * [Super Mario 3D World](https://www.nintendo.com/store/products/super-mario-3d-world-plus-bowsers-fury-switch/)
 * [Tokyo Mirage Sessions ♯FE](https://www.nintendo.com/store/products/tokyo-mirage-sessions-fe-encore-switch/)
 * [The Wonderful 101](https://www.nintendo.com/store/products/the-wonderful-101-remastered-switch/)
-### Gameboy/Gameboy Colour
-### Gameboy Advance
-### DS
-### 3DS
+</details>
+
+NOTE: The below handhelds currently do not have complete lists
+<details>
+<summary><h3>Gameboy/Gameboy Colour</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>Gameboy Advance</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>DS</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>3DS</h3></summary>
+
+</details>
