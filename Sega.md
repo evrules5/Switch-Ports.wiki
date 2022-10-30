@@ -126,6 +126,10 @@
 
 * [Grandia II](https://www.nintendo.com/store/products/grandia-hd-collection-switch/)
 
+Games that were ported to both Dreamcast and Switch:
+
+* [Mega Man 8](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
+
 </details>
 
 <details>
