@@ -83,13 +83,37 @@
 * [Castlevania III: Dracula's Curse](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Contra](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Super Contra](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
+* [Crash'n the Boys Street Challenge](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* Double Dragon
+  * [Retro Brawler Bundle](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+  * [Standalone release](https://www.nintendo.com/store/products/double-dragon-switch/)
+* Double Dragon II: The Revenge
+  * [Retro Brawler Bundle](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+  * [Standalone release](https://www.nintendo.com/store/products/double-dragon-the-revenge-switch/)
+* Double Dragon III: The Sacred Stones
+  * [Retro Brawler Bundle](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+  * [Standalone release](https://www.nintendo.com/store/products/double-dragon-the-sacred-stones-switch/)
+* [Downtown Nekketsu March Super-Awesome Field Day!](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Downtown Nekketsu Story](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Downtown Special Kunio-kun's Historical Period Drama!](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Go-Go! Nekketsu Hockey Club Slip-and-Slide Madness](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Kid Dracula](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Kunio-kun's Nekketsu Soccer League](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Mega Man](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 2](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 3](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 4](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 5](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 6](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
+* [Nekketsu Fighting Legend](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Nekketsu High School Dodgeball Club](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Nekketsu High School Dodgeball Club - Soccer Story](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Nekketsu Renegade Kunio-kun](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Nekketsu! Street Basketball All-Out Dunk Heroes](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Renegade](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [River City Ransom](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Super Dodge Ball](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Surprise! Nekketsu New Records! The Distant Gold Medal](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 
 </details>
 
@@ -163,11 +187,14 @@
 * Umihara Kawase (JP ONLY)
 * Wild Guns
 
-**Available outside Nintendo Switch Online**\
+**Available outside Nintendo Switch Online**
 
+* [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Contra III: The Alien Wars](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Darius Force/Super Nova](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * [Darius Twin](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
+* [The Jungle Book](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
+* [The Lion King](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Live a Live](https://www.nintendo.com/store/products/live-a-live-switch/)
 * [Mega Man 7](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man X](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
@@ -296,12 +323,15 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h3>Gameboy/Gameboy Colour</h3></summary>
 
+* [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Final Fantasy Adventure](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [The Final Fantasy Legend/SaGa](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
 * [The Final Fantasy Legend II/SaGa II](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
 * [The Final Fantasy Legend III/SaGa III](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
+* [The Jungle Book](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
+* [The Lion King](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 </details>
 
