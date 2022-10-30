@@ -78,12 +78,15 @@
 * Zelda II: The Adventure of Link
 
 **Available outside Nintendo Switch Online**
+* [Alpha Mission](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
+* [Athena](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * [Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Simon's Quest](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania III: Dracula's Curse](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Contra](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Super Contra](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Crash'n the Boys Street Challenge](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Crystalis](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * Double Dragon
   * [Retro Brawler Bundle](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
   * [Standalone release](https://www.nintendo.com/store/products/double-dragon-switch/)
@@ -97,6 +100,9 @@
 * [Downtown Nekketsu Story](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Downtown Special Kunio-kun's Historical Period Drama!](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Go-Go! Nekketsu Hockey Club Slip-and-Slide Madness](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Guerrilla War](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
+* [Ikari Warriors](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
+* [Ikari III: The Rescue](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * [Kid Dracula](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Kunio-kun's Nekketsu Soccer League](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Mega Man](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
@@ -110,10 +116,12 @@
 * [Nekketsu High School Dodgeball Club - Soccer Story](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Nekketsu Renegade Kunio-kun](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Nekketsu! Street Basketball All-Out Dunk Heroes](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [P.O.W.: Prisoners of War](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * [Renegade](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [River City Ransom](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Super Dodge Ball](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Surprise! Nekketsu New Records! The Distant Gold Medal](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Victory Road](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 
 </details>
 
@@ -206,6 +214,9 @@
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+
+Games ported to both SNES and Switch:
+* [DOOM](https://www.nintendo.com/store/products/doom-1993-switch/)
 
 </details>
 
@@ -343,11 +354,23 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h3>Gameboy Advance</h3></summary>
 
+* [Mega Man Battle Network](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
+* [Mega Man Battle Network 2](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
+* [Mega Man Battle Network 3 Blue & White](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
+* [Mega Man Battle Network 4 Red Sun & Blue Moon](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-2-switch/)
+* [Mega Man Battle Network 5 Team Protoman & Team Colonel](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-2-switch/)
+* [Mega Man Battle Network 6 Cybeast Gregar & Cybest Falzar](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-2-switch/)
+* [Mega Man Zero](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
+* [Mega Man Zero 2](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
+* [Mega Man Zero 3](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
+* [Mega Man Zero 4](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 </details>
 
 <details>
 <summary><h3>DS</h3></summary>
 
+* [Mega Man ZX](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
+* [Mega Man ZX Advent](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 </details>
 
 <details>
