@@ -77,7 +77,7 @@
 * Yoshi
 * Zelda II: The Adventure of Link
 
-**Available Outside Nintendo Switch Online**
+**Available outside Nintendo Switch Online**
 
 </details>
 
@@ -85,9 +85,73 @@
 <summary><h3>SNES</h3></summary>
 
 **Nintendo Switch Online**
+* Bombuzal
+* Brawl Brothers
+* Breath of Fire
+* Breath of Fire II
+* Claymates (NTSC/PAL ONLY)
+* Congo's Caper (NTSC/PAL ONLY)
+* Demon's Crest
+* Donkey Kong Country
+* Donkey Kong Country 2: Diddy's Kong Quest
+* Donkey Kong Country 3: Dixie Kong's Double Trouble!
+* Doomsday Warrior
+* Earthbound
+* Earthworm Jim (NTSC/PAL ONLY)
+* F-Zero
+* Fighter's History
+* Fire Emblem: Genealogy of the Holy War (JP ONLY)
+* Fire Emblem: Mystery of the Emblem (JP ONLY)
+* Harvest Moon (JP ONLY)
+* The Ignition Factor
+* Jelly Boy (NTSC/PAL ONLY)
+* Joe & Mac
+* Joe & Mac 2: Lost in the Tropics
+* Kirby no Kirakira Kizzu (JP ONLY)
+* Kirby Super Star
+* Kirby's Avalanch (NTSC/PAL ONLY)
+* Kirby's Dream Course
+* Kirby's Dream Land 3
+* Kunio-kun no Dodgeball da yo Zen'in Shūgō (JP ONLY)
+* The Legend of Zelda: A Link to the Past
+* Magical Drop II
+* Mario's Super Picross
+* Natsume Championship Wrestling (NTSC/PAL ONLY)
+* Operation Logic Bomb (NTSC/PAL ONLY)
+* Panel de Pon/Tetris Attack
+* The Peace Keepers (NTSC/PAL ONLY)
+* Pilotwings
+* Pop'n TwinBee
+* Prehistorik Man (NTSC/PAL ONLY)
+* Psycho Dream
+* Rival Turf!
+* Shin Megami Tensei (JP ONLY)
+* Shin Megami Tensei II (JP ONLY)
+* Shin Megami Tensei If... (JP ONLY)
+* Smash Tennis
+* Spanky's Quest (NTSC/PAL ONLY)
+* Star Fox
+* Star Fox 2
+* Stunt Race FX
+* Sugoi Hebereke (JP ONLY)
+* Super Baseball Simulator 1.000 (NTSC/PAL ONLY)
+* Super E.D.F Earth Defense Force
+* Super Ghouls 'n Ghosts
+* Super Mario All-Stars
+* Super Mario Kart
+* Super Mario World
+* Super Mario World 2: Yoshi's Island
+* Super Metroid
+* Super Punch-Out!!
+* Super Puyo Puyo 2
+* Super Soccer
+* Super Tennis
+* Super Valis IV (NTSC/PAL ONLY)
+* Tuff E Nuff
+* Umihara Kawase (JP ONLY)
+* Wild Guns
 
-
-**Available Outside Nintendo Switch Online**
+**Available outside Nintendo Switch Online**
 
 </details>
 
