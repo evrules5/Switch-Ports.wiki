@@ -35,5 +35,70 @@
 * ToeJam & Earl
 * Zero Wing
 
+**Part of [SEGA Genesis Classics](https://www.nintendo.com/store/products/sega-genesis-classics-switch/)**
+* Alex Kidd in the Enchanted Castle
+* Alien Soldier
+* Alien Storm
+* Altered Beast
+* Beyond Oasis
+* Bio-Hazard Battle
+* Bonanza Bros.
+* Columns
+* Columns III
+* Comix Zone
+* Crack Down
+* Decap Attack
+* Dr. Robotnik's Mean Bean Machine
+* Dynamite Headdy
+* ESWAT: City Under Siege
+* Fatal Labyrinth
+* Flicky
+* Gain Ground
+* Galaxy Force II
+* Golden Axe
+* Golden Axe II
+* Golden Axe III
+* Gunstar Heroes
+* Kid Chameleon
+* Landstalker
+* Light Crusader
+* Phantasy Star II
+* Phantasy Star III: Generations of Doom
+* Phantasy Star IV: The End of the Millennium
+* Ristar
+* Shining Force
+* Shining Force II
+* Shining in the Darkness
+* The Revenge of Shinobi
+* Shadow Dancer: The Secret of Shinobi
+* Shinobi III
+* Sonic the Hedgehog
+* Sonic the Hedgehog 2
+* Sonic Spinball
+* Sonic 3D Blast
+* Space Harrier II
+* Streets of Rage
+* Streets of Rage 2
+* Streets of Rage 3
+* Super Thunder Blade
+* Sword of Vermillion
+* ToeJam & Earl
+* ToeJam & Earl in Panic on Funkotron
+* Vectorman
+* Vectorman 2
+* Virtua Fighter 2
+
+**Available seperately**
+* [Columns](https://www.nintendo.com/store/products/sega-ages-columns-ii-a-voyage-through-time-switch/)
+* [Herzog Zwei](https://www.nintendo.com/store/products/sega-ages-herzog-zwei-switch/)
+* Sonic the Hedgehog
+  * [Sega Ages](https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-switch/)
+  * [Sonic Origins](https://www.nintendo.com/store/products/sonic-origins-switch/)
+* [Sonic CD](https://www.nintendo.com/store/products/sonic-origins-switch/)
+* Sonic the Hedgehog 2
+  * [Sega Ages](https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-2-switch/)
+  * [Sonic Origins](https://www.nintendo.com/store/products/sonic-origins-switch/)
+* [Sonic the Hedgehog 3](https://www.nintendo.com/store/products/sonic-origins-switch/)
+
 ### Saturn
 ### Dreamcast
