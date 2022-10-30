@@ -23,6 +23,7 @@
 * [PAC-MAN WORLD](https://www.nintendo.com/store/products/pac-man-world-re-pac-switch/)
 * [PowerSlave/Exhumed](https://www.nintendo.com/store/products/powerslave-exhumed-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/) (Based on the GameCube remake)
+* [SaGa Frontier](https://www.nintendo.com/store/products/saga-frontier-remastered-switch/)
 * [Shadow Man](https://www.nintendo.com/store/products/shadow-man-remastered-switch/)
 * [Star Ocean](https://www.nintendo.com/store/products/star-ocean-first-departure-r-switch/)
 * [Spyro the Dragon 1](https://www.nintendo.com/store/products/spyro-reignited-trilogy-switch/)
@@ -41,9 +42,22 @@ Games that were ported to PS1 and Switch:
 <details>
 <summary><h3>Playstation 2</h3></summary>
 
+* [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
+
 </details>
 
 <details>
 <summary><h3>Playstation 3</h3></summary>
 
+</details>
+
+<details>
+<summary><h3>Playstation Portable</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>Playstation Vita</h3></summary>
+
+* [SaGa: Scarlet Grace](https://www.nintendo.com/store/products/saga-scarlet-grace-ambitions-switch/)
 </details>
