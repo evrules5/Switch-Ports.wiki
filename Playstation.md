@@ -59,6 +59,9 @@ Playstation Network releases:
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
+Games ported to both PS3 and Switch:
+* [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+
 </details>
 
 <details>
@@ -70,4 +73,8 @@ Playstation Network releases:
 <summary><h3>Playstation Vita</h3></summary>
 
 * [SaGa: Scarlet Grace](https://www.nintendo.com/store/products/saga-scarlet-grace-ambitions-switch/)
+
+Games ported to both Vita and Switch:
+* [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+
 </details>
