@@ -1,5 +1,5 @@
 <details>
-<summary><h3>NES</h3></summary>
+<summary><h3>NES/Famicom</h3></summary>
 
 **Nintendo Switch Online**
 * Adventures of Lolo (NTSC/PAL ONLY)
@@ -78,6 +78,10 @@
 * Zelda II: The Adventure of Link
 
 **Available outside Nintendo Switch Online**
+* [Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Castlevania II: Simon's Quest](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Castlevania III: Dracula's Curse](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Kid Dracula](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Mega Man](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 2](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 3](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
@@ -88,7 +92,7 @@
 </details>
 
 <details>
-<summary><h3>SNES</h3></summary>
+<summary><h3>SNES/Super Famicom</h3></summary>
 
 **Nintendo Switch Online**
 * Bombuzal
@@ -165,6 +169,7 @@
 * [Mega Man X2](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
 * [Mega Man X3](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+* [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 
 </details>
@@ -279,10 +284,12 @@ Games that were ported to both Gamecube and Switch:
 * [The Wonderful 101](https://www.nintendo.com/store/products/the-wonderful-101-remastered-switch/)
 </details>
 
-NOTE: The below handhelds currently do not have lists
+NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h3>Gameboy/Gameboy Colour</h3></summary>
 
+* [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 </details>
 
 <details>
