@@ -2,7 +2,80 @@
 <summary><h3>NES</h3></summary>
 
 **Nintendo Switch Online**
-
+* Adventures of Lolo (NTSC/PAL ONLY)
+* Adventures of Lolo 2 (JP ONLY)
+* Atlantis no Nazo (JP ONLY)
+* Balloon Fight
+* Baseball
+* Blaster Master
+* City Connection
+* Clu Clu Land (NTSC/PAL ONLY)
+* Clu Clu Land: Welcome to New Cluclu Land (JP ONLY)
+* Crystalis
+* Daiva Story 6: Imperial of Nirsartia
+* Dig Dug II
+* Donkey Kong
+* Donkey Kong Jr.
+* Donkey Kong 3
+* Double Dragon
+* Double Dragon II: The Revenge
+* Downtown Nekketsu Kōshinkyoku: Soreyuke Daiundōkai (JP ONLY)
+* Dr. Mario
+* Earthbound Beginnings
+* Eliminator Boat Duel (NTSC/PAL ONLY)
+* Excitebike
+* Famicom Wars (JP ONLY)
+* Fire 'n Ice
+* Fire Emblem: Shadow Dragon and the Blade of Light (JP ONLY)
+* Ghosts 'n Goblins
+* Gradius
+* Ice Climber
+* Ice Hockey
+* The Immortal (NTSC/PAL ONLY)
+* Journey to Sillius
+* Joy Mech Fight (JP ONLY)
+* Kid Icarus
+* Kirby's Adventure
+* Kung Fu Heroes
+* The Legend of Zelda
+* Mappy-Land
+* Mario Bros.
+* Metroid
+* Mighty Bomb Jack
+* NES Open Tournament Golf
+* Nightshade (NTSC/PAL ONLY)
+* Ninja Gaiden
+* Ninja JaJaMaru-kun
+* Pinball
+* Pro Wrestling
+* Punch-Out!!
+* River City Ransom
+* Route-16 Turbo (JP ONLY)
+* Rygar
+* S.C.A.T.: Special Cybernetic Attack Team (NTSC/PAL ONLY)
+* Shadow of the Ninja (NTSC/PAL ONLY)
+* Smash Ping Pong (JP ONLY)
+* Soccer
+* Solomon's Key
+* Star Soldier
+* StarTropics (NTSC ONLY)
+* Super Dodge Ball
+* Super Mario Bros.
+* Super Mario Bros.: The Lost Levels
+* Super Mario Bros. 2
+* Super Mario Bros. 3
+* Tecmo Bowl
+* Tennis
+* Tsuppari Oozumou (JP ONLY)
+* TwinBee
+* Vice: Project Doom
+* Volleyball
+* Vs. Excitebike
+* Wario's Woods
+* Wrecking Crew
+* Yie Ar Kung-Fu (JP ONLY)
+* Yoshi
+* Zelda II: The Adventure of Link
 
 **Available Outside Nintendo Switch Online**
 
@@ -128,7 +201,7 @@ Games that were ported to both Gamecube and Switch:
 * [The Wonderful 101](https://www.nintendo.com/store/products/the-wonderful-101-remastered-switch/)
 </details>
 
-NOTE: The below handhelds currently do not have complete lists
+NOTE: The below handhelds currently do not have lists
 <details>
 <summary><h3>Gameboy/Gameboy Colour</h3></summary>
 
