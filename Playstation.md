@@ -34,7 +34,7 @@
 * [Tony Hawk’s Pro Skater 1](https://www.nintendo.com/store/products/tony-hawks-pro-skater-1-and-2-switch/)
 * [Tony Hawk's Pro Skater 2](https://www.nintendo.com/store/products/tony-hawks-pro-skater-1-and-2-switch/)
 
-Games that were ported to PS1 and Switch:
+Games that were ported to both PS1 and Switch:
 * [Doom](https://www.nintendo.com/store/products/doom-switch/)
 * [Duke Nukem 3D](https://www.nintendo.com/store/products/duke-nukem-3d-20th-anniversary-world-tour-switch/)
 </details>
@@ -44,6 +44,9 @@ Games that were ported to PS1 and Switch:
 
 * [Klonoa 2: Lunatea's Veil](https://www.nintendo.com/store/products/klonoa-phantasy-reverie-series-switch/)
 * [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
+
+Games that were ported to both PS2 and Switch:
+* [Grandia II](https://www.nintendo.com/store/products/grandia-hd-collection-switch/)
 
 </details>
 
