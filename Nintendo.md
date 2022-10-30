@@ -349,6 +349,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * [The Jungle Book](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [The Lion King](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
+* [Shantae](https://www.nintendo.com/store/products/shantae-switch/)
 </details>
 
 <details>
