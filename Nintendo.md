@@ -81,6 +81,8 @@
 * [Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Simon's Quest](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania III: Dracula's Curse](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Contra](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
+* [Super Contra](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Kid Dracula](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Mega Man](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 2](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
@@ -163,6 +165,7 @@
 
 **Available outside Nintendo Switch Online**\
 
+* [Contra III: The Alien Wars](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Live a Live](https://www.nintendo.com/store/products/live-a-live-switch/)
 * [Mega Man 7](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man X](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
@@ -290,6 +293,7 @@ NOTE: The below handhelds currently do not have in depth lists
 
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 </details>
 
 <details>
