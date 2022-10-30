@@ -1,6 +1,8 @@
 <details>
 <summary><h3>Master System</h3></summary>
 
+* [SAGAIA](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
+
 </details>
 
 <details>
@@ -98,7 +100,9 @@
 * [Castlevania: Bloodlines](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Columns](https://www.nintendo.com/store/products/sega-ages-columns-ii-a-voyage-through-time-switch/)
 * [Contra: Hard Corps](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
+* [Darius II](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * [Herzog Zwei](https://www.nintendo.com/store/products/sega-ages-herzog-zwei-switch/)
+* [SAGAIA](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * Sonic the Hedgehog
   * [Sega Ages](https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-switch/)
   * [Sonic Origins](https://www.nintendo.com/store/products/sonic-origins-switch/)
