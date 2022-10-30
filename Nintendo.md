@@ -166,6 +166,8 @@
 **Available outside Nintendo Switch Online**\
 
 * [Contra III: The Alien Wars](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
+* [Darius Force/Super Nova](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
+* [Darius Twin](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * [Live a Live](https://www.nintendo.com/store/products/live-a-live-switch/)
 * [Mega Man 7](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man X](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
@@ -297,9 +299,9 @@ NOTE: The below handhelds currently do not have in depth lists
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Final Fantasy Adventure](https://www.nintendo.com/store/products/collection-of-mana-switch/)
-* [The Final Fantasy Legend](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
-* [The Final Fantasy Legend II](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
-* [The Final Fantasy Legend III](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
+* [The Final Fantasy Legend/SaGa](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
+* [The Final Fantasy Legend II/SaGa II](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
+* [The Final Fantasy Legend III/SaGa III](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 </details>
 
