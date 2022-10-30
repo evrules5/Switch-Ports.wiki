@@ -293,6 +293,7 @@ NOTE: The below handhelds currently do not have in depth lists
 
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Final Fantasy Adventure](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 </details>
 
