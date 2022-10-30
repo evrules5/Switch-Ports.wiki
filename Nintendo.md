@@ -157,14 +157,15 @@
 * Umihara Kawase (JP ONLY)
 * Wild Guns
 
-**Available outside Nintendo Switch Online**
-[Live a Live](https://www.nintendo.com/store/products/live-a-live-switch/)
-[Mega Man 7](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
-[Mega Man X](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
-[Mega Man X2](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
-[Mega Man X3](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
-[Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
-[Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+**Available outside Nintendo Switch Online**\
+
+* [Live a Live](https://www.nintendo.com/store/products/live-a-live-switch/)
+* [Mega Man 7](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
+* [Mega Man X](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
+* [Mega Man X2](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
+* [Mega Man X3](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-switch/)
+* [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+* [Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 
 </details>
 
