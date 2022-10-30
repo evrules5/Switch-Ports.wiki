@@ -97,6 +97,7 @@
 **Available seperately**
 * [Castlevania: Bloodlines](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Columns](https://www.nintendo.com/store/products/sega-ages-columns-ii-a-voyage-through-time-switch/)
+* [Contra: Hard Corps](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Herzog Zwei](https://www.nintendo.com/store/products/sega-ages-herzog-zwei-switch/)
 * Sonic the Hedgehog
   * [Sega Ages](https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-switch/)
