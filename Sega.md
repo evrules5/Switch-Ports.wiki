@@ -118,3 +118,8 @@
 <summary><h3>Dreamcast</h3></summary>
 
 </details>
+
+<details>
+<summary><h3>Game Gear</h3></summary>
+
+</details>
