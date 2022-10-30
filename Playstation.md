@@ -42,6 +42,7 @@ Games that were ported to PS1 and Switch:
 <details>
 <summary><h3>Playstation 2</h3></summary>
 
+* [Klonoa 2: Lunatea's Veil](https://www.nintendo.com/store/products/klonoa-phantasy-reverie-series-switch/)
 * [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
 
 </details>
