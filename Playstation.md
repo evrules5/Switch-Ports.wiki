@@ -43,6 +43,8 @@ Games that were ported to both PS1 and Switch:
 <summary><h3>Playstation 2</h3></summary>
 
 * [Klonoa 2: Lunatea's Veil](https://www.nintendo.com/store/products/klonoa-phantasy-reverie-series-switch/)
+* [Mega Man X7](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-2-switch/)
+* [Mega Man X8](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-2-switch/)
 * [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
 
 Games that were ported to both PS2 and Switch:
