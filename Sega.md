@@ -1,5 +1,11 @@
-### Master System
-### Mega Drive/Genesis
+<details>
+<summary><h3>Master System</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>Mega Drive/Genesis</h3></summary>
+
 **Nintendo Switch Online**
 * Alien Soldier
 * Alisia Dragoon
@@ -99,6 +105,14 @@
   * [Sega Ages](https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-2-switch/)
   * [Sonic Origins](https://www.nintendo.com/store/products/sonic-origins-switch/)
 * [Sonic the Hedgehog 3](https://www.nintendo.com/store/products/sonic-origins-switch/)
+</details>
 
-### Saturn
-### Dreamcast
+<details>
+<summary><h3>Saturn</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>Dreamcast</h3></summary>
+
+</details>
