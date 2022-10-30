@@ -124,6 +124,8 @@
 <details>
 <summary><h3>Dreamcast</h3></summary>
 
+* [Grandia II](https://www.nintendo.com/store/products/grandia-hd-collection-switch/)
+
 </details>
 
 <details>
