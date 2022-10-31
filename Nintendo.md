@@ -377,4 +377,6 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h3>3DS</h3></summary>
 
+* [Miitopia](https://www.nintendo.com/store/products/miitopia-switch/)
+* [Resident Evil Revelations](https://www.nintendo.com/store/products/resident-evil-revelations-switch/)
 </details>
