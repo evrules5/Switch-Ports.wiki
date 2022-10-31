@@ -56,6 +56,12 @@ Games that were ported to both PS2 and Switch:
 <summary><h3>Playstation 3</h3></summary>
 
 Retail releases:
+* [Assassin’s Creed II](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
+* [Assassin’s Creed Brotherhood](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
+* [Assassin’s Creed Revelations](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
+* [Assassin’s Creed III](https://www.nintendo.com/store/products/assassins-creed-iii-remastered-switch/)
+* [Assassin’s Creed IV: Black Flag](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
+* [Assassin’s Creed Rogue](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
 
 Playstation Network releases:
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
