@@ -1,7 +1,8 @@
 <details>
-<summary><h3>NES/Famicom</h3></summary>
+<summary><h2>NES/Famicom</h2></summary>
 
-**Nintendo Switch Online**
+<h3>Nintendo Switch Online</h3>
+
 * Adventures of Lolo (NTSC/PAL ONLY)
 * Adventures of Lolo 2 (JP ONLY)
 * Atlantis no Nazo (JP ONLY)
@@ -77,7 +78,8 @@
 * Yoshi
 * Zelda II: The Adventure of Link
 
-**Available outside Nintendo Switch Online**
+<h3>Available outside Nintendo Switch Online</h3>
+
 * [Alpha Mission](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * [Athena](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * [Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
@@ -126,9 +128,10 @@
 </details>
 
 <details>
-<summary><h3>SNES/Super Famicom</h3></summary>
+<summary><h2>SNES/Super Famicom</h2></summary>
 
-**Nintendo Switch Online**
+<h3>Nintendo Switch Online</h3>
+
 * Bombuzal
 * Brawl Brothers
 * Breath of Fire
@@ -195,7 +198,7 @@
 * Umihara Kawase (JP ONLY)
 * Wild Guns
 
-**Available outside Nintendo Switch Online**
+<h3>Available outside Nintendo Switch Online</h3>
 
 * [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Contra III: The Alien Wars](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
@@ -221,9 +224,10 @@ Games ported to both SNES and Switch:
 </details>
 
 <details>
-<summary><h3>N64</h3></summary>
+<summary><h2>N64</h2></summary>
 
-**Nintendo Switch Online**
+<h3>Nintendo Switch Online</h3>
+
 * 1080° Snowboarding
 * Banjo-Kazooie
 * Custom Robo (JP ONLY)
@@ -270,7 +274,7 @@ Games that were ported to both N64 and Switch:
 </details>
 
 <details>
-<summary><h3>GameCube</h3></summary>
+<summary><h2>GameCube</h2></summary>
 
 * [Final Fantasy Crystal Chronicles](https://www.nintendo.com/store/products/final-fantasy-crystal-chronicles-remastered-edition-switch/)
 * [Mr. Driller DrillLand](https://www.nintendo.com/store/products/mr-driller-drillland-switch/)
@@ -289,12 +293,15 @@ Games that were ported to both N64 and Switch:
 Games that were ported to both Gamecube and Switch:
 * [Asterix & Obelix XXL](https://www.nintendo.com/store/products/asterix-and-obelix-xxl-romastered-switch/)
 * [Ikargua](https://www.nintendo.com/store/products/ikaruga-switch/)
+* [Resident Evil 2](https://www.nintendo.com/store/products/resident-evil-2-cloud-gameplay-demo-switch/) **(CLOUD VERSION)** (Based on PS4 Remake)
+* [Resident Evil 3: Nemesis](https://www.nintendo.com/store/products/resident-evil-2-cloud-gameplay-demo-switch/) **(CLOUD VERSION)** (Based on PS4 Remake)
 </details>
 
 <details>
-<summary><h3>Wii</h3></summary>
+<summary><h2>Wii</h2></summary>
 
-Retail releases:
+<h3>Retail releases</h3>
+
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
@@ -309,13 +316,19 @@ Retail releases:
 * [Super Monkey Ball: Banana Blitz](https://www.nintendo.com/store/products/super-monkey-ball-banana-blitz-hd-switch/)
 * [Xenoblade Chronicles](https://www.nintendo.com/store/products/xenoblade-chronicles-definitive-edition-switch/)
 
-WiiWare:
+<h3>WiiWare</h3
+
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 </details>
 
+Games that were ported to both Wii and Switch:
+* [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
+* [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
+* [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
+
 <details>
-<summary><h3>Wii U</h3></summary>
+<summary><h2>Wii U</h2></summary>
 
 * [Bayonetta 2](https://www.nintendo.com/store/products/bayonetta-2-switch/)
 * [Captain Toad: Treasure Tracker](https://www.nintendo.com/store/products/captain-toad-treasure-tracker-switch/)
@@ -337,7 +350,7 @@ WiiWare:
 
 NOTE: The below handhelds currently do not have in depth lists
 <details>
-<summary><h3>Gameboy/Gameboy Colour</h3></summary>
+<summary><h2>Gameboy/Gameboy Colour</h2></summary>
 
 * [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
@@ -353,7 +366,7 @@ NOTE: The below handhelds currently do not have in depth lists
 </details>
 
 <details>
-<summary><h3>Gameboy Advance</h3></summary>
+<summary><h2>Gameboy Advance</h2></summary>
 
 * [Mega Man Battle Network](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
 * [Mega Man Battle Network 2](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
@@ -368,14 +381,14 @@ NOTE: The below handhelds currently do not have in depth lists
 </details>
 
 <details>
-<summary><h3>DS</h3></summary>
+<summary><h2>DS</h2></summary>
 
 * [Mega Man ZX](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Mega Man ZX Advent](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 </details>
 
 <details>
-<summary><h3>3DS</h3></summary>
+<summary><h2>3DS</h2></summary>
 
 * [Miitopia](https://www.nintendo.com/store/products/miitopia-switch/)
 * [Resident Evil Revelations](https://www.nintendo.com/store/products/resident-evil-revelations-switch/)
