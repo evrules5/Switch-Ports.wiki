@@ -295,6 +295,7 @@ Games that were ported to both Gamecube and Switch:
 * [Ikargua](https://www.nintendo.com/store/products/ikaruga-switch/)
 * [Resident Evil 2](https://www.nintendo.com/store/products/resident-evil-2-cloud-gameplay-demo-switch/) **(CLOUD VERSION)** (Based on PS4 Remake)
 * [Resident Evil 3: Nemesis](https://www.nintendo.com/store/products/resident-evil-2-cloud-gameplay-demo-switch/) **(CLOUD VERSION)** (Based on PS4 Remake)
+* [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
 </details>
 
 <details>
@@ -360,6 +361,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * [The Final Fantasy Legend II/SaGa II](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
 * [The Final Fantasy Legend III/SaGa III](https://www.nintendo.com/store/products/collection-of-saga-final-fantasy-legend-switch/)
 * [The Jungle Book](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
+* [The Legend of Zelda: Link's Awakening/DX](https://www.nintendo.com/store/products/the-legend-of-zelda-links-awakening-switch/) (HD Remake)
 * [The Lion King](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Shantae](https://www.nintendo.com/store/products/shantae-switch/)
@@ -378,6 +380,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * [Mega Man Zero 2](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Mega Man Zero 3](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Mega Man Zero 4](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
+* [Pokémon Mystery Dungeon: Red Rescue Team](https://www.nintendo.com/store/products/pokemon-mystery-dungeon-rescue-team-dx-switch/) (HD Remake)
 </details>
 
 <details>
@@ -385,6 +388,9 @@ NOTE: The below handhelds currently do not have in depth lists
 
 * [Mega Man ZX](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Mega Man ZX Advent](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
+* [Pokémon Diamond](https://www.nintendo.com/store/products/pokemon-brilliant-diamond-switch/) (HD Remake)
+* [Pokémon Pearl](https://www.nintendo.com/store/products/pokemon-shining-pearl-switch/) (HD Remake)
+* [Pokémon Mystery Dungeon: Blue Rescue Team](https://www.nintendo.com/store/products/pokemon-mystery-dungeon-rescue-team-dx-switch/) (HD Remake)
 </details>
 
 <details>
