@@ -14,6 +14,8 @@ Retail releases:
 * [Assassin’s Creed III](https://www.nintendo.com/store/products/assassins-creed-iii-remastered-switch/)
 * [Assassin’s Creed IV: Black Flag](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
 * [Assassin’s Creed Rogue](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
+* [Portal](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
+* [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
 
