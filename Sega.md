@@ -1,14 +1,15 @@
 <details>
-<summary><h3>Master System</h3></summary>
+<summary><h2>Master System</h2></summary>
 
 * [SAGAIA](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 
 </details>
 
 <details>
-<summary><h3>Mega Drive/Genesis</h3></summary>
+<summary><h2>Mega Drive/Genesis</h2></summary>
 
-**Nintendo Switch Online**
+<h3>Nintendo Switch Online</h3>
+
 * Alien Soldier
 * Alisia Dragoon
 * Altered Beast
@@ -43,7 +44,8 @@
 * ToeJam & Earl
 * Zero Wing
 
-**Part of [SEGA Genesis Classics](https://www.nintendo.com/store/products/sega-genesis-classics-switch/)**
+### Part of [SEGA Genesis Classics](https://www.nintendo.com/store/products/sega-genesis-classics-switch/)
+
 * Alex Kidd in the Enchanted Castle
 * Alien Soldier
 * Alien Storm
@@ -96,7 +98,8 @@
 * Vectorman 2
 * Virtua Fighter 2
 
-**Available seperately**
+<h3>Available seperately</h3>
+
 * [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Castlevania: Bloodlines](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Columns](https://www.nintendo.com/store/products/sega-ages-columns-ii-a-voyage-through-time-switch/)
@@ -117,22 +120,23 @@
 </details>
 
 <details>
-<summary><h3>Saturn</h3></summary>
+<summary><h2>Saturn</h2></summary>
 
 </details>
 
 <details>
-<summary><h3>Dreamcast</h3></summary>
+<summary><h2>Dreamcast</h2></summary>
 
 * [Grandia II](https://www.nintendo.com/store/products/grandia-hd-collection-switch/)
 
 Games that were ported to both Dreamcast and Switch:
 
 * [Mega Man 8](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
+* [Star Wars Episode I: Racer](https://www.nintendo.com/store/products/star-wars-episode-i-racer-switch/)
 
 </details>
 
 <details>
-<summary><h3>Game Gear</h3></summary>
+<summary><h2>Game Gear</h2></summary>
 
 </details>
