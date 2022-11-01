@@ -201,6 +201,7 @@
 <h3>Available outside Nintendo Switch Online</h3>
 
 * [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
+* [Castlevania: Dracula X/Vampire's Kiss](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
 * [Contra III: The Alien Wars](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Darius Force/Super Nova](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * [Darius Twin](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
@@ -370,6 +371,9 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>Gameboy Advance</h2></summary>
 
+* [Castlevania: Aria of Sorrow](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
+* [Castlevania: Circle of the Moon](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
+* [Castlevania: Harmony of Dissonance](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
 * [Mega Man Battle Network](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
 * [Mega Man Battle Network 2](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
 * [Mega Man Battle Network 3 Blue & White](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
