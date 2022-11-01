@@ -1,12 +1,17 @@
 <details>
-<summary><h3>Xbox</h3></summary>
+<summary><h2>Xbox</h2></summary>
+
+* [Star Wars Jedi Knight: Jedi Academy](https://www.nintendo.com/store/products/star-wars-jedi-knight-jedi-academy-switch/)
+
+Games that were ported to both Xbox and Switch:
+* [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
 
 </details>
 
 <details>
-<summary><h3>Xbox 360</h3></summary>
+<summary><h2>Xbox 360</h2></summary>
 
-Retail releases:
+<h3>Retail releases</h3>
 
 * [Assassin’s Creed II](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
 * [Assassin’s Creed Brotherhood](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
@@ -19,7 +24,8 @@ Retail releases:
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
 
-Xbox Live exclusives:
+<h3>Xbox Live exclusives</h3>
+
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
