@@ -23,8 +23,8 @@
 * [PAC-MAN WORLD](https://www.nintendo.com/store/products/pac-man-world-re-pac-switch/) (HD Remake)
 * [PowerSlave/Exhumed](https://www.nintendo.com/store/products/powerslave-exhumed-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/) (Based on the GameCube remake)
-* [Resident Evil 2](https://www.nintendo.com/store/products/resident-evil-2-cloud-gameplay-demo-switch/) **(CLOUD VERSION BASED ON PS4 REMAKE)**
-* [Resident Evil 3](https://www.nintendo.com/store/products/resident-evil-3-cloud-gameplay-demo-switch/) **(CLOUD VERSION BASED ON PS4 REMAKE)**
+* [Resident Evil 2](https://www.nintendo.com/store/products/resident-evil-2-cloud-gameplay-demo-switch/) **(CLOUD VERSION)** (BASED ON PS4 REMAKE)
+* [Resident Evil 3](https://www.nintendo.com/store/products/resident-evil-3-cloud-gameplay-demo-switch/) **(CLOUD VERSION)** (BASED ON PS4 REMAKE)
 * [SaGa Frontier](https://www.nintendo.com/store/products/saga-frontier-remastered-switch/)
 * [Shadow Man](https://www.nintendo.com/store/products/shadow-man-remastered-switch/)
 * [Star Ocean](https://www.nintendo.com/store/products/star-ocean-first-departure-r-switch/)
@@ -75,6 +75,7 @@ Games that were ported to both PS2 and Switch:
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
 
 <h3>Playstation Network exclusives</h3>
+
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
