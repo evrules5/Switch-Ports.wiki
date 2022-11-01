@@ -1,5 +1,5 @@
 <details>
-<summary><h3>Playstation 1</h3></summary>
+<summary><h2>Playstation 1</h2></summary>
 
 * [Chrono Cross](https://www.nintendo.com/store/products/chrono-cross-the-radical-dreamers-edition-switch/)
 * [Crash Bandicoot 1](https://www.nintendo.com/store/products/crash-bandicoot-n-sane-trilogy-switch/) (HD Remake)
@@ -42,7 +42,7 @@ Games that were ported to both PS1 and Switch:
 </details>
 
 <details>
-<summary><h3>Playstation 2</h3></summary>
+<summary><h2>Playstation 2</h2></summary>
 
 * [Kingdom Hearts](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
 * [Kingdom Hearts: Re:Chain of Memories](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
@@ -59,9 +59,10 @@ Games that were ported to both PS2 and Switch:
 </details>
 
 <details>
-<summary><h3>Playstation 3</h3></summary>
+<summary><h2>Playstation 3</h2></summary>
 
-Retail releases:
+<h3>Retail releases</h3>
+
 * [Assassin’s Creed II](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
 * [Assassin’s Creed Brotherhood](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
 * [Assassin’s Creed Revelations](https://www.nintendo.com/store/products/assassins-creed-the-ezio-collection-switch/)
@@ -73,7 +74,7 @@ Retail releases:
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
 
-Playstation Network exclusives:
+<h3>Playstation Network exclusives</h3>
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
@@ -87,12 +88,12 @@ Games ported to both PS3 and Switch:
 </details>
 
 <details>
-<summary><h3>Playstation Portable</h3></summary>
+<summary><h2>Playstation Portable</h2></summary>
 
 </details>
 
 <details>
-<summary><h3>Playstation Vita</h3></summary>
+<summary><h2>Playstation Vita</h2></summary>
 
 * [SaGa: Scarlet Grace](https://www.nintendo.com/store/products/saga-scarlet-grace-ambitions-switch/)
 
