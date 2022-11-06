@@ -221,6 +221,8 @@
 * [Romancing SaGa 3](https://www.nintendo.com/store/products/romancing-saga-3-switch/)
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* [Teenage Mutant Ninja Turtles IV: Turtles in Time](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles: Tournament Fighters](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * [Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 
 Games ported to both SNES and Switch:
@@ -326,12 +328,12 @@ Games that were ported to both Gamecube and Switch:
 
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
-</details>
 
 Games that were ported to both Wii and Switch:
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
+</details>
 
 <details>
 <summary><h2>Wii U</h2></summary>
