@@ -44,6 +44,8 @@ Games that were ported to both PS1 and Switch:
 <details>
 <summary><h2>Playstation 2</h2></summary>
 
+* [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
+* [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
 * [Kingdom Hearts](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
 * [Kingdom Hearts: Re:Chain of Memories](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
 * [Kingdom Hearts 2](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
@@ -84,6 +86,8 @@ Games that were ported to both PS2 and Switch:
 
 Games ported to both PS3 and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+* [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
+* [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 * [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
@@ -104,5 +108,7 @@ Games ported to both PS3 and Switch:
 
 Games ported to both Vita and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+* [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
+* [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 
 </details>
