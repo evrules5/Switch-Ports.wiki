@@ -2,6 +2,8 @@
 <summary><h2>Xbox</h2></summary>
 
 * [Star Wars Jedi Knight: Jedi Academy](https://www.nintendo.com/store/products/star-wars-jedi-knight-jedi-academy-switch/)
+* [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
+* [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
 
 Games that were ported to both Xbox and Switch:
 * [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
