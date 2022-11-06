@@ -330,6 +330,7 @@ Games that were ported to both Gamecube and Switch:
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
 Games that were ported to both Wii and Switch:
+* [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
