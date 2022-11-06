@@ -50,6 +50,7 @@ Games that were ported to both PS1 and Switch:
 * [Klonoa 2: Lunatea's Veil](https://www.nintendo.com/store/products/klonoa-phantasy-reverie-series-switch/)
 * [Mega Man X7](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-2-switch/)
 * [Mega Man X8](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-2-switch/)
+* [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
 * [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
 * [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
 * [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
@@ -83,6 +84,7 @@ Games that were ported to both PS2 and Switch:
 
 Games ported to both PS3 and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+* [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
