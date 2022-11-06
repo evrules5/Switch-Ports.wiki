@@ -123,6 +123,10 @@
 * [River City Ransom](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Super Dodge Ball](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Surprise! Nekketsu New Records! The Distant Gold Medal](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* [Teenage Mutant Ninja Turtles](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles II: The Arcade Game](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles III: The Manhattan Project](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles: Tournament Fighters](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * [Victory Road](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 
 </details>
