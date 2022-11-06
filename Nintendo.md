@@ -372,6 +372,9 @@ NOTE: The below handhelds currently do not have in depth lists
 * [The Lion King](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Operation C](https://www.nintendo.com/store/products/contra-anniversary-collection-switch/)
 * [Shantae](https://www.nintendo.com/store/products/shantae-switch/)
+* [Teenage Mutant Ninja Turtles: Fall of The Foot Clan](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles II: Back From The Sewers](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles III: Radical Rescue](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 </details>
 
 <details>
