@@ -117,6 +117,8 @@
   * [Sega Ages](https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-2-switch/)
   * [Sonic Origins](https://www.nintendo.com/store/products/sonic-origins-switch/)
 * [Sonic the Hedgehog 3](https://www.nintendo.com/store/products/sonic-origins-switch/)
+* [Teenage Mutant Ninja Turtles: The Hyperstone Heist](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
+* [Teenage Mutant Ninja Turtles: Tournament Fighters](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 </details>
 
 <details>
