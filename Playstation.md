@@ -74,6 +74,10 @@ Games that were ported to both PS2 and Switch:
 * [Assassin’s Creed III](https://www.nintendo.com/store/products/assassins-creed-iii-remastered-switch/)
 * [Assassin’s Creed IV: Black Flag](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
 * [Assassin’s Creed Rogue](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
+* [Lego Harry Potter: Years 1-4](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
+* [Lego Harry Potter: Years 5-7](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
+* [Lego Jurassic World](https://www.nintendo.com/store/products/lego-jurassic-world-switch/)
+* [Lego Marvel Super Heroes](https://www.nintendo.com/store/products/lego-marvel-super-heroes-switch/)
 * [Portal](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
@@ -104,11 +108,13 @@ Games ported to both PS3 and Switch:
 <details>
 <summary><h2>Playstation Vita</h2></summary>
 
+* [Lego Jurassic World](https://www.nintendo.com/store/products/lego-jurassic-world-switch/)
 * [SaGa: Scarlet Grace](https://www.nintendo.com/store/products/saga-scarlet-grace-ambitions-switch/)
 
 Games ported to both Vita and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
 * [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 * [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
+* [Lego Harry Potter: Years 5-7](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
 
 </details>
