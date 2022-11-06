@@ -51,6 +51,8 @@ Games that were ported to both PS1 and Switch:
 * [Mega Man X7](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-2-switch/)
 * [Mega Man X8](https://www.nintendo.com/store/products/mega-man-x-legacy-collection-2-switch/)
 * [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
+* [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
+* [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
 
 Games that were ported to both PS2 and Switch:
 * [Grandia II](https://www.nintendo.com/store/products/grandia-hd-collection-switch/)
