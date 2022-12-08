@@ -415,5 +415,7 @@ NOTE: The below handhelds currently do not have in depth lists
 <summary><h2>3DS</h2></summary>
 
 * [Miitopia](https://www.nintendo.com/store/products/miitopia-switch/)
+* [Mutant Mudds](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
+* [Mutant Mudds Super Challenge](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
 * [Resident Evil Revelations](https://www.nintendo.com/store/products/resident-evil-revelations-switch/)
 </details>
