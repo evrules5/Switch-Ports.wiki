@@ -11,10 +11,12 @@
 <h3>Nintendo Switch Online</h3>
 
 * Alien Soldier
+* Alien Storm
 * Alisia Dragoon
 * Altered Beast
 * Beyond Oasis
 * Castlevania: Bloodlines
+* Columns
 * Comix Zone
 * Contra: Hard Corps
 * Dr. Robotnik's Mean Bean Machine (NTSC/PAL ONLY)
@@ -22,6 +24,7 @@
 * Earthworm Jim
 * Ecco the Dolphin
 * Golden Axe
+* Golden Axe II
 * Gunstar Heroes
 * Light Crusader
 * Mega Man: The Wily Wars
@@ -42,6 +45,7 @@
 * Target Earth
 * Thunder Force II
 * ToeJam & Earl
+* Virtua Fighter 2
 * Zero Wing
 
 ### Part of [SEGA Genesis Classics](https://www.nintendo.com/store/products/sega-genesis-classics-switch/)
