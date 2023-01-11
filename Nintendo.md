@@ -293,6 +293,7 @@ Games that were ported to both N64 and Switch:
 * [Spongebob Squarepants: Battle for Bikini Botttom](https://www.nintendo.com/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/)
 * [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
 * Super Mario Sunshine (Part of Super Mario 3D All-Stars, which is no longer available on the eShop)
+* [Tales of Symphonia](https://www.nintendo.com/store/products/tales-of-symphonia-remastered-switch/)
 * [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
 * [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
 * [XIII](https://www.nintendo.com/store/products/xiii-switch/)
