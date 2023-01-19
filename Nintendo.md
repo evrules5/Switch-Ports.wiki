@@ -314,6 +314,7 @@ Games that were ported to both Gamecube and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
+* Dokapon Kingdom
 * [Go Vacation](https://www.nintendo.com/store/products/go-vacation-switch/)
 * [Kirby's Return to Dreamland](https://www.nintendo.com/store/products/kirbys-return-to-dream-land-deluxe-switch/)
 * [Klonoa](https://www.nintendo.com/store/products/klonoa-phantasy-reverie-series-switch/)
