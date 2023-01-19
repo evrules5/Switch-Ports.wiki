@@ -44,6 +44,7 @@ Games that were ported to both PS1 and Switch:
 <details>
 <summary><h2>Playstation 2</h2></summary>
 
+* Dokapon Kingdom (Based on Wii version)
 * [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
 * [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
 * [Kingdom Hearts](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
