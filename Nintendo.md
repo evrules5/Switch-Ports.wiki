@@ -283,14 +283,17 @@ Games that were ported to both N64 and Switch:
 <details>
 <summary><h2>GameCube</h2></summary>
 
+* [Baten Kaitos](https://www.nintendo.com/store/products/baten-kaitos-i-and-ii-hd-remaster-switch/)
+* [Baten Kaitos II](https://www.nintendo.com/store/products/baten-kaitos-i-and-ii-hd-remaster-switch/)
 * [Final Fantasy Crystal Chronicles](https://www.nintendo.com/store/products/final-fantasy-crystal-chronicles-remastered-edition-switch/)
+* [Metroid Prime](https://www.nintendo.com/store/products/metroid-prime-remastered-switch/)
 * [Mr. Driller DrillLand](https://www.nintendo.com/store/products/mr-driller-drillland-switch/)
 * [PAC-MAN VS](https://www.nintendo.com/store/products/namco-museum-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
 * [Sphinx and the Cursed Mummy](https://www.nintendo.com/store/products/sphinx-and-the-cursed-mummy-switch/)
-* [Spongebob Squarepants: Battle for Bikini Botttom](https://www.nintendo.com/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/)
+* [Spongebob Squarepants: Battle for Bikini Bottom](https://www.nintendo.com/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/)
 * [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
 * Super Mario Sunshine (Part of Super Mario 3D All-Stars, which is no longer available on the eShop)
 * [Tales of Symphonia](https://www.nintendo.com/store/products/tales-of-symphonia-remastered-switch/)
@@ -334,6 +337,7 @@ Games that were ported to both Gamecube and Switch:
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
 Games that were ported to both Wii and Switch:
+* [Metroid Prime](https://www.nintendo.com/store/products/metroid-prime-remastered-switch/)
 * [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
@@ -367,6 +371,26 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>Gameboy/Gameboy Colour</h2></summary>
 
+<h3>Nintendo Switch Online</h3>
+
+* Alone in the Dark (NTSC/PAL ONLY)
+* Game & Watch Gallery 3
+* Gargoyle’s Quest
+* Kaeru no Tame ni Kane wa Naru (JP ONLY)
+* Kirby’s Dream Land
+* Kirby Tilt ‘n’ Tumble
+* The Legend of Zelda: Link’s Awakening DX
+* The Legend of Zelda: Oracle of Ages
+* The Legend of Zelda: Oracle of Seasons
+* Metroid II: Return of Samus
+* Pokémon Trading Card Game
+* Super Mario Land 2: The Six Golden Coins
+* Tetris
+* Wario Land 3
+* Yakuman (JP ONLY)
+
+<h3>Available outside Nintendo Switch Online</h3>
+
 * [Aladdin](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [Castlevania: The Adventure](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Castlevania II: Belmont's Revenge](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
@@ -387,6 +411,23 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>Gameboy Advance</h2></summary>
 
+<h3>Nintendo Switch Online</h3>
+
+* F-Zero: Maximum Velocity
+* Fire Emblem: The Binding Blade (JP ONLY)
+* Fire Emblem: The Blazing Blade
+* Golden Sun
+* Kirby and the Amazing Mirror
+* Kuru Kuru Kururin
+* The Legend of Zelda: The Minish Cap
+* Mario & Luigi: Superstar Saga
+* Mario Kart: Super Circuit
+* Metroid Fusion
+* Super Mario Advance 4: Super Mario Bros. 3
+* WarioWare, Inc.: Mega Microgames!
+
+<h3>Available outside Nintendo Switch Online </h3>
+
 * [Castlevania: Aria of Sorrow](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
 * [Castlevania: Circle of the Moon](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
 * [Castlevania: Harmony of Dissonance](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
@@ -406,6 +447,9 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>DS</h2></summary>
 
+* [Etrian Odyssey](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
+* [Etrian Odyssey II: Heroes of Lagaard](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
+* [Etrian Odyssey III: The Drowned City](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
 * [Mega Man ZX](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Mega Man ZX Advent](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Pokémon Diamond](https://www.nintendo.com/store/products/pokemon-brilliant-diamond-switch/) (HD Remake)
