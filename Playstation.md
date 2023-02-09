@@ -47,6 +47,8 @@ Games that were ported to both PS1 and Switch:
 * Dokapon Kingdom (Based on Wii version)
 * [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
 * [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
+* [Katamary Damacy](https://www.nintendo.com/store/products/katamari-damacy-reroll-switch/)
+* [We Love Katamary](https://www.nintendo.com/store/products/we-love-katamari-reroll-plus-royal-reverie-switch/)
 * [Kingdom Hearts](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
 * [Kingdom Hearts: Re:Chain of Memories](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
 * [Kingdom Hearts 2](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
