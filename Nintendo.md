@@ -220,10 +220,13 @@
 * [Romancing SaGa 2](https://www.nintendo.com/store/products/romancing-saga-2-switch/)
 * [Romancing SaGa 3](https://www.nintendo.com/store/products/romancing-saga-3-switch/)
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+* [Star Ocean](https://www.nintendo.com/store/products/star-ocean-first-departure-r-switch/) (Based on the PSP remake)
 * [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
 * [Teenage Mutant Ninja Turtles IV: Turtles in Time](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * [Teenage Mutant Ninja Turtles: Tournament Fighters](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
-* [Trials of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+* Trials of Mana
+  * [Collection of Mana version](https://www.nintendo.com/store/products/collection-of-mana-switch/)
+  * [HD Remake](https://www.nintendo.com/store/products/trials-of-mana-switch/)
 
 Games ported to both SNES and Switch:
 * [DOOM](https://www.nintendo.com/store/products/doom-1993-switch/)
