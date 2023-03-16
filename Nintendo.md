@@ -74,6 +74,7 @@
 * Vs. Excitebike
 * Wario's Woods
 * Wrecking Crew
+* Xevious
 * Yie Ar Kung-Fu (JP ONLY)
 * Yoshi
 * Zelda II: The Adventure of Link
@@ -176,6 +177,7 @@
 * Prehistorik Man (NTSC/PAL ONLY)
 * Psycho Dream
 * Rival Turf!
+* Side Pocket
 * Shin Megami Tensei (JP ONLY)
 * Shin Megami Tensei II (JP ONLY)
 * Shin Megami Tensei If... (JP ONLY)
@@ -377,10 +379,12 @@ NOTE: The below handhelds currently do not have in depth lists
 <h3>Nintendo Switch Online</h3>
 
 * Alone in the Dark (NTSC/PAL ONLY)
+* BurgerTime Deluxe
 * Game & Watch Gallery 3
 * Gargoyle’s Quest
 * Kaeru no Tame ni Kane wa Naru (JP ONLY)
 * Kirby’s Dream Land
+* Kirby’s Dream Land 2
 * Kirby Tilt ‘n’ Tumble
 * The Legend of Zelda: Link’s Awakening DX
 * The Legend of Zelda: Oracle of Ages
