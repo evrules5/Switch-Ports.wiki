@@ -23,13 +23,16 @@
 * Dynamite Headdy
 * Earthworm Jim
 * Ecco the Dolphin
+* Flicky
 * Golden Axe
 * Golden Axe II
 * Gunstar Heroes
+* Kid Chameleon
 * Light Crusader
 * Mega Man: The Wily Wars
 * MUSHA
 * Phantasy Star IV
+* Pulseman
 * Puyo Puyo (JP ONLY)
 * Ristar
 * Shining Force
@@ -38,6 +41,7 @@
 * Sonic Spinball
 * Sonic the Hedgehog 2
 * Space Harrier II
+* Street Fighter II: Special Champion Edition
 * Streets of Rage 2
 * Strider
 * Super Fantasy Zone
