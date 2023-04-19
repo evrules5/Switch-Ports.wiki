@@ -52,7 +52,7 @@
 * Virtua Fighter 2
 * Zero Wing
 
-### Part of [SEGA Genesis Classics](https://www.nintendo.com/store/products/sega-genesis-classics-switch/)
+### Available in [SEGA Genesis Classics](https://www.nintendo.com/store/products/sega-genesis-classics-switch/)
 
 * Alex Kidd in the Enchanted Castle
 * Alien Soldier
@@ -148,5 +148,19 @@ Games that were ported to both Dreamcast and Switch:
 
 <details>
 <summary><h2>Game Gear</h2></summary>
+
+### Available in [Sonic Origins Plus](https://www.nintendo.com/store/products/sonic-origins-switch/)
+* Dr. Robotnik's Mean Bean Machine
+* Sonic Blast
+* Sonic Chaos
+* Sonic Drift
+* Sonic Drift 2
+* Sonic Labyrinth
+* Sonic Spinball
+* Sonic the Hedgehog
+* Sonic the Hedgehog 2
+* Sonic the Hedgehog Triple Trouble
+* Tails Adventure
+* Tails’ Skypatrol
 
 </details>
