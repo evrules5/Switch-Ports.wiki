@@ -43,6 +43,7 @@
 * Mario Bros.
 * Metroid
 * Mighty Bomb Jack
+* Mystery Tower (Tower of Babel)
 * NES Open Tournament Golf
 * Nightshade (NTSC/PAL ONLY)
 * Ninja Gaiden
@@ -154,7 +155,7 @@
 * Fighter's History
 * Fire Emblem: Genealogy of the Holy War (JP ONLY)
 * Fire Emblem: Mystery of the Emblem (JP ONLY)
-* Harvest Moon (JP ONLY)
+* Harvest Moon
 * The Ignition Factor
 * Jelly Boy (NTSC/PAL ONLY)
 * Joe & Mac
@@ -379,6 +380,7 @@ NOTE: The below handhelds currently do not have in depth lists
 <h3>Nintendo Switch Online</h3>
 
 * Alone in the Dark (NTSC/PAL ONLY)
+* Blaster Master: Enemy Below
 * BurgerTime Deluxe
 * Game & Watch Gallery 3
 * Gargoyle’s Quest
