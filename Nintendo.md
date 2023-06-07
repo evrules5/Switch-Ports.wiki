@@ -432,6 +432,9 @@ NOTE: The below handhelds currently do not have in depth lists
 * Mario & Luigi: Superstar Saga
 * Mario Kart: Super Circuit
 * Metroid Fusion
+* Super Mario Advance: Super Mario Bros. 2
+* Super Mario Advance 2: Super Mario World
+* Super Mario Advance 3: Yoshi’s Island
 * Super Mario Advance 4: Super Mario Bros. 3
 * WarioWare, Inc.: Mega Microgames!
 
