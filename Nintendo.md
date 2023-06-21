@@ -225,6 +225,7 @@
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [Star Ocean](https://www.nintendo.com/store/products/star-ocean-first-departure-r-switch/) (Based on the PSP remake)
 * [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
+* Super Mario RPG: Legend of the Seven Stars (HD Remake)
 * [Teenage Mutant Ninja Turtles IV: Turtles in Time](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * [Teenage Mutant Ninja Turtles: Tournament Fighters](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * Trials of Mana
@@ -298,6 +299,8 @@ Games that were ported to both N64 and Switch:
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
+* [Pikmin](https://www.nintendo.com/store/products/pikmin-1-switch/)
+* [Pikmin 2](https://www.nintendo.com/store/products/pikmin-2-switch/)
 * [Sphinx and the Cursed Mummy](https://www.nintendo.com/store/products/sphinx-and-the-cursed-mummy-switch/)
 * [Spongebob Squarepants: Battle for Bikini Bottom](https://www.nintendo.com/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/)
 * [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
@@ -472,6 +475,7 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>3DS</h2></summary>
 
+* Luigi’s Mansion 2
 * [Miitopia](https://www.nintendo.com/store/products/miitopia-switch/)
 * [Mutant Mudds](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
 * [Mutant Mudds Super Challenge](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
