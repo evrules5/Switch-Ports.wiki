@@ -273,7 +273,8 @@ Games ported to both SNES and Switch:
 * WinBack
 * Yoshi's Story
 
-**Available outside Nintendo Switch Online**
+<h3>Available outside Nintendo Switch Online</h3>
+
 * [Doom 64](https://www.nintendo.com/store/products/doom-64-switch/)
 * Glover
 * [Quake 64](https://www.nintendo.com/store/products/quake-switch/) (Expansion within Quake)
