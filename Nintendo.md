@@ -480,4 +480,9 @@ NOTE: The below handhelds currently do not have in depth lists
 * [Mutant Mudds](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
 * [Mutant Mudds Super Challenge](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
 * [Resident Evil Revelations](https://www.nintendo.com/store/products/resident-evil-revelations-switch/)
+
+Games ported to both 3DS and Switch:
+
+* [Captain Toad: Treasure Tracker](https://www.nintendo.com/store/products/captain-toad-treasure-tracker-switch/)
+
 </details>
