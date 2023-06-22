@@ -225,7 +225,7 @@
 * [Secret of Mana](https://www.nintendo.com/store/products/collection-of-mana-switch/)
 * [Star Ocean](https://www.nintendo.com/store/products/star-ocean-first-departure-r-switch/) (Based on the PSP remake)
 * [Super Castlevania](https://www.nintendo.com/store/products/castlevania-anniversary-collection-switch/)
-* Super Mario RPG: Legend of the Seven Stars (HD Remake)
+* [Super Mario RPG: Legend of the Seven Stars](https://www.nintendo.com/store/products/super-mario-rpg-switch/) (HD Remake)
 * [Teenage Mutant Ninja Turtles IV: Turtles in Time](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * [Teenage Mutant Ninja Turtles: Tournament Fighters](https://www.nintendo.com/store/products/teenage-mutant-ninja-turtles-the-cowabunga-collection-switch/)
 * Trials of Mana
