@@ -115,6 +115,8 @@
 * [Mega Man 4](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 5](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
 * [Mega Man 6](https://www.nintendo.com/store/products/mega-man-legacy-collection-switch/)
+* [Metal Gear](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
+* [Snake Eater (Metal Gear 2)](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
 * [Nekketsu Fighting Legend](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Nekketsu High School Dodgeball Club](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Nekketsu High School Dodgeball Club - Soccer Story](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
