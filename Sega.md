@@ -19,15 +19,18 @@
 * Columns
 * Comix Zone
 * Contra: Hard Corps
+* Crusader of Centy
 * Dr. Robotnik's Mean Bean Machine (NTSC/PAL ONLY)
 * Dynamite Headdy
 * Earthworm Jim
 * Ecco the Dolphin
 * Flicky
+* Ghouls ‘n Ghosts
 * Golden Axe
 * Golden Axe II
 * Gunstar Heroes
 * Kid Chameleon
+* Landstalker
 * Light Crusader
 * Mega Man: The Wily Wars
 * MUSHA
@@ -38,6 +41,7 @@
 * Shining Force
 * Shining Force II
 * Shinobi III: Return of the Ninja Master
+* The Revenge of Shinobi
 * Sonic Spinball
 * Sonic the Hedgehog 2
 * Space Harrier II
