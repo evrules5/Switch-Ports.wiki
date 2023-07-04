@@ -190,7 +190,7 @@
 * Star Fox 2
 * Stunt Race FX
 * Sugoi Hebereke (JP ONLY)
-* Super Baseball Simulator 1.000 (NTSC/PAL ONLY)
+* Super Baseball Simulator 1.000
 * Super E.D.F Earth Defense Force
 * Super Ghouls 'n Ghosts
 * Super Mario All-Stars
