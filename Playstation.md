@@ -95,9 +95,15 @@ Games that were ported to both PS2 and Switch:
   * [BioShock: The Collection](https://www.nintendo.com/store/products/bioshock-the-collection-switch/)
   * [Standalone](https://www.nintendo.com/store/products/bioshock-infinite-the-complete-edition-switch/)
 * Borderlands
+  * [Legendary Collection](https://www.nintendo.com/store/products/borderlands-legendary-collection-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/borderlands-game-of-the-year-edition-switch/)
 * Borderlands 2
+  * [Legendary Collection](https://www.nintendo.com/store/products/borderlands-legendary-collection-switch/)
+  * [Handsome Collection](https://www.nintendo.com/store/products/borderlands-the-handsome-collection-switch/)
 * Borderlands: The Pre-Sequel
-* Tales From the Borderlands
+  * [Legendary Collection](https://www.nintendo.com/store/products/borderlands-legendary-collection-switch/)
+  * [Handsome Collection](https://www.nintendo.com/store/products/borderlands-the-handsome-collection-switch/)
+* [Tales From the Borderlands](https://www.nintendo.com/store/products/tales-from-the-borderlands-switch/)
 * Crysis
   * [Crysis Remastered Trilogy](https://www.nintendo.com/store/products/crysis-remastered-trilogy-switch/)
   * [Standalone](https://www.nintendo.com/store/products/crysis-remastered-switch/)
