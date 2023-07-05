@@ -113,15 +113,21 @@ Games that were ported to both PS2 and Switch:
 * Crysis 3
   * [Crysis Remastered Trilogy](https://www.nintendo.com/store/products/crysis-remastered-trilogy-switch/)
   * [Standalone](https://www.nintendo.com/store/products/crysis-3-remastered-switch/)
+* [Darksiders](https://www.nintendo.com/store/products/darksiders-warmastered-edition-switch/)
+* [Darksiders II](https://www.nintendo.com/store/products/darksiders-ii-deathinitive-edition-switch/)
 * [Dark Souls](https://www.nintendo.com/store/products/dark-souls-remastered-switch/)
+* [Dragon’s Dogma](https://www.nintendo.com/store/products/dragons-dogma-dark-arisen-switch/)
+* [The Elder Scrolls V: Skyrim](https://www.nintendo.com/store/products/the-elder-scrolls-v-skyrim-anniversary-edition-switch/)
 * [Lego Harry Potter: Years 1-4](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
 * [Lego Harry Potter: Years 5-7](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
 * [Lego Jurassic World](https://www.nintendo.com/store/products/lego-jurassic-world-switch/)
 * [Lego Marvel Super Heroes](https://www.nintendo.com/store/products/lego-marvel-super-heroes-switch/)
+* [Ni No Kuni: Wrath of the White Witch](https://www.nintendo.com/store/products/ni-no-kuni-wrath-of-the-white-witch-switch/)
 * [Portal](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
+* [Tales of Vesperia](https://www.nintendo.com/store/products/tales-of-vesperia-definitive-edition-switch/)
 
 <h3>Playstation Network exclusives</h3>
 
@@ -131,6 +137,9 @@ Games that were ported to both PS2 and Switch:
 Games ported to both PS3 and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
 * [Assassin’s Creed Liberations](https://www.nintendo.com/store/products/assassins-creed-iii-remastered-switch/)
+* Diablo III
+  * [Prime Evil Collection](https://www.nintendo.com/store/products/diablo-prime-evil-collection-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/diablo-iii-eternal-collection-switch/)
 * [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 * [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 * [Metal Gear](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
