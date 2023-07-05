@@ -71,6 +71,9 @@ Games that were ported to both Xbox and Switch:
 
 Games ported to both Xbox 360 and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+* Diablo III
+  * [Prime Evil Collection](https://www.nintendo.com/store/products/diablo-prime-evil-collection-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/diablo-iii-eternal-collection-switch/)
 * [Metal Gear](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
 * [Metal Gear 2: Solid Snake](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
 * [Metal Gear Solid 2: Sons of Liberty](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
