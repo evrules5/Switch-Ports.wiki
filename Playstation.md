@@ -82,6 +82,32 @@ Games that were ported to both PS2 and Switch:
 * [Assassin’s Creed III](https://www.nintendo.com/store/products/assassins-creed-iii-remastered-switch/)
 * [Assassin’s Creed IV: Black Flag](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
 * [Assassin’s Creed Rogue](https://www.nintendo.com/store/products/assassins-creed-the-rebel-collection-switch/)
+* [Batman: Arkham Asylum](https://www.nintendo.com/store/products/batman-arkham-trilogy-switch/)
+* [Batman: Arkham City](https://www.nintendo.com/store/products/batman-arkham-trilogy-switch/)
+* [Bayonetta](https://www.nintendo.com/store/products/bayonetta-switch/)
+* BioShock
+  * [BioShock: The Collection](https://www.nintendo.com/store/products/bioshock-the-collection-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/bioshock-remastered-switch/)
+* BioShock 2
+  * [BioShock: The Collection](https://www.nintendo.com/store/products/bioshock-the-collection-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/bioshock-2-remastered-switch/)
+* BioShock Infinite
+  * [BioShock: The Collection](https://www.nintendo.com/store/products/bioshock-the-collection-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/bioshock-infinite-the-complete-edition-switch/)
+* Borderlands
+* Borderlands 2
+* Borderlands: The Pre-Sequel
+* Tales From the Borderlands
+* Crysis
+  * [Crysis Remastered Trilogy](https://www.nintendo.com/store/products/crysis-remastered-trilogy-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/crysis-remastered-switch/)
+* Crysis 2
+  * [Crysis Remastered Trilogy](https://www.nintendo.com/store/products/crysis-remastered-trilogy-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/crysis-2-remastered-switch/)
+* Crysis 3
+  * [Crysis Remastered Trilogy](https://www.nintendo.com/store/products/crysis-remastered-trilogy-switch/)
+  * [Standalone](https://www.nintendo.com/store/products/crysis-3-remastered-switch/)
+* [Dark Souls](https://www.nintendo.com/store/products/dark-souls-remastered-switch/)
 * [Lego Harry Potter: Years 1-4](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
 * [Lego Harry Potter: Years 5-7](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
 * [Lego Jurassic World](https://www.nintendo.com/store/products/lego-jurassic-world-switch/)
