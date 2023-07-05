@@ -57,6 +57,7 @@ Games that were ported to both Xbox and Switch:
 * [Dark Souls](https://www.nintendo.com/store/products/dark-souls-remastered-switch/)
 * [Dragon’s Dogma](https://www.nintendo.com/store/products/dragons-dogma-dark-arisen-switch/)
 * [The Elder Scrolls V: Skyrim](https://www.nintendo.com/store/products/the-elder-scrolls-v-skyrim-anniversary-edition-switch/)
+* [The Last Remnant](https://www.nintendo.com/store/products/the-last-remnant-remastered-switch/)
 * [Ni No Kuni: Wrath of the White Witch](https://www.nintendo.com/store/products/ni-no-kuni-wrath-of-the-white-witch-switch/)
 * [Portal](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
