@@ -468,6 +468,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * [Etrian Odyssey](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
 * [Etrian Odyssey II: Heroes of Lagaard](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
 * [Etrian Odyssey III: The Drowned City](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
+* [Ghost Trick: Phantom Detective](https://www.nintendo.com/store/products/ghost-trick-phantom-detective-switch/)
 * [Mega Man ZX](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Mega Man ZX Advent](https://www.nintendo.com/store/products/mega-man-zero-zx-legacy-collection-switch/)
 * [Pokémon Diamond](https://www.nintendo.com/store/products/pokemon-brilliant-diamond-switch/) (HD Remake)
@@ -478,7 +479,7 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>3DS</h2></summary>
 
-* Luigi’s Mansion 2
+* Luigi’s Mansion 2 (Dark Moon)
 * [Miitopia](https://www.nintendo.com/store/products/miitopia-switch/)
 * [Mutant Mudds](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
 * [Mutant Mudds Super Challenge](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
@@ -487,5 +488,6 @@ NOTE: The below handhelds currently do not have in depth lists
 Games ported to both 3DS and Switch:
 
 * [Captain Toad: Treasure Tracker](https://www.nintendo.com/store/products/captain-toad-treasure-tracker-switch/)
+* [Metal Gear Solid 3: Snake Eater](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
 
 </details>
