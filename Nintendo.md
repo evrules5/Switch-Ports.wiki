@@ -20,7 +20,7 @@
 * Donkey Kong 3
 * Double Dragon
 * Double Dragon II: The Revenge
-* Downtown Nekketsu Kōshinkyoku: Soreyuke Daiundōkai (JP ONLY)
+* Downtown Nekketsu March Super-Awesome Field Day!
 * Dr. Mario
 * Earthbound Beginnings
 * Eliminator Boat Duel (NTSC/PAL ONLY)
@@ -34,7 +34,7 @@
 * Ice Hockey
 * The Immortal (NTSC/PAL ONLY)
 * Journey to Sillius
-* Joy Mech Fight (JP ONLY)
+* Joy Mech Fight
 * Kid Icarus
 * Kirby's Adventure
 * Kung Fu Heroes
@@ -162,7 +162,7 @@
 * Jelly Boy (NTSC/PAL ONLY)
 * Joe & Mac
 * Joe & Mac 2: Lost in the Tropics
-* Kirby no Kirakira Kizzu (JP ONLY)
+* Kirby Star Stacker (Kirby no Kirakira Kizzu)
 * Kirby Super Star
 * Kirby's Avalanch (NTSC/PAL ONLY)
 * Kirby's Dream Course
@@ -399,6 +399,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * The Legend of Zelda: Oracle of Seasons
 * Metroid II: Return of Samus
 * Pokémon Trading Card Game
+* Quest for Camelot
 * Super Mario Land 2: The Six Golden Coins
 * Tetris
 * Wario Land 3
