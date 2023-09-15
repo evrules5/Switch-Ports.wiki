@@ -299,11 +299,12 @@ Games that were ported to both N64 and Switch:
 * [Metroid Prime](https://www.nintendo.com/store/products/metroid-prime-remastered-switch/)
 * [Mr. Driller DrillLand](https://www.nintendo.com/store/products/mr-driller-drillland-switch/)
 * [PAC-MAN VS](https://www.nintendo.com/store/products/namco-museum-switch/)
+* [Paper Mario: The Thousand Year Door](https://www.nintendo.com/store/products/paper-mario-the-thousand-year-door-switch/) (HD Remake)
+* [Pikmin](https://www.nintendo.com/store/products/pikmin-1-switch/)
+* [Pikmin 2](https://www.nintendo.com/store/products/pikmin-2-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
-* [Pikmin](https://www.nintendo.com/store/products/pikmin-1-switch/)
-* [Pikmin 2](https://www.nintendo.com/store/products/pikmin-2-switch/)
 * [Sphinx and the Cursed Mummy](https://www.nintendo.com/store/products/sphinx-and-the-cursed-mummy-switch/)
 * [Spongebob Squarepants: Battle for Bikini Bottom](https://www.nintendo.com/store/products/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/)
 * [Star Wars Jedi Knight II: Jedi Outcast](https://www.nintendo.com/store/products/star-wars-jedi-knight-ii-jedi-outcast-switch/)
@@ -327,6 +328,7 @@ Games that were ported to both Gamecube and Switch:
 <h3>Retail releases</h3>
 
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+* [Another Code: R - A Journey Into Lost Memories](https://www.nintendo.com/store/products/another-code-recollection-switch/)
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
 * Dokapon Kingdom
@@ -351,6 +353,8 @@ Games that were ported to both Gamecube and Switch:
 Games that were ported to both Wii and Switch:
 * [Metroid Prime](https://www.nintendo.com/store/products/metroid-prime-remastered-switch/)
 * [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
+* [Pikmin](https://www.nintendo.com/store/products/pikmin-1-switch/)
+* [Pikmin 2](https://www.nintendo.com/store/products/pikmin-2-switch/)
 * [Resident Evil](https://www.nintendo.com/store/products/resident-evil-switch/)
 * [Resident Evil Zero](https://www.nintendo.com/store/products/resident-evil-0-switch/)
 * [Resident Evil 4](https://www.nintendo.com/store/products/resident-evil-4-switch/)
@@ -450,6 +454,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * [Castlevania: Aria of Sorrow](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
 * [Castlevania: Circle of the Moon](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
 * [Castlevania: Harmony of Dissonance](https://www.nintendo.com/store/products/castlevania-advance-collection-switch/)
+* [Mario vs Donkey Kong](https://www.nintendo.com/store/products/mario-vs-donkey-kong-switch/) (HD Remake)
 * [Mega Man Battle Network](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
 * [Mega Man Battle Network 2](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
 * [Mega Man Battle Network 3 Blue & White](https://www.nintendo.com/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/)
@@ -466,6 +471,7 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>DS</h2></summary>
 
+* [Another Code: Two Memories](https://www.nintendo.com/store/products/another-code-recollection-switch/)
 * [Etrian Odyssey](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
 * [Etrian Odyssey II: Heroes of Lagaard](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
 * [Etrian Odyssey III: The Drowned City](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
@@ -480,7 +486,7 @@ NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>3DS</h2></summary>
 
-* Luigi’s Mansion 2 (Dark Moon)
+* [Luigi’s Mansion 2 (Dark Moon)](https://www.nintendo.com/store/products/luigis-mansion-2-hd-switch/)
 * [Miitopia](https://www.nintendo.com/store/products/miitopia-switch/)
 * [Mutant Mudds](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
 * [Mutant Mudds Super Challenge](https://www.nintendo.com/store/products/mutant-mudds-collection-switch/)
