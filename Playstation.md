@@ -36,6 +36,9 @@
 * [Spyro: Year of the Dragon](https://www.nintendo.com/store/products/spyro-reignited-trilogy-switch/) (HD Remake)
 * Suikoden I
 * Suikoden II
+* [Tomb Raider](https://www.nintendo.com/store/products/tomb-raider-i-iii-remastered-starring-lara-croft-switch/)
+* [Tomb Raider II](https://www.nintendo.com/store/products/tomb-raider-i-iii-remastered-starring-lara-croft-switch/)
+* [Tomb Raider III](https://www.nintendo.com/store/products/tomb-raider-i-iii-remastered-starring-lara-croft-switch/)
 * [Tony Hawk’s Pro Skater 1](https://www.nintendo.com/store/products/tony-hawks-pro-skater-1-and-2-switch/) (HD Remake)
 * [Tony Hawk's Pro Skater 2](https://www.nintendo.com/store/products/tony-hawks-pro-skater-1-and-2-switch/) (HD Remake)
 
