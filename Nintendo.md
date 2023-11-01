@@ -14,6 +14,7 @@
 * Clu Clu Land: Welcome to New Cluclu Land (JP ONLY)
 * Crystalis
 * Daiva Story 6: Imperial of Nirsartia
+* Devil World
 * Dig Dug II
 * Donkey Kong
 * Donkey Kong Jr.
@@ -43,6 +44,7 @@
 * Mario Bros.
 * Metroid
 * Mighty Bomb Jack
+* The Mysterious Murasame Castle
 * Mystery Tower (Tower of Babel)
 * NES Open Tournament Golf
 * Nightshade (NTSC/PAL ONLY)
@@ -392,6 +394,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * Alone in the Dark (NTSC/PAL ONLY)
 * Blaster Master: Enemy Below
 * BurgerTime Deluxe
+* Castlevania Legends
 * Game & Watch Gallery 3
 * Gargoyle’s Quest
 * Kaeru no Tame ni Kane wa Naru (JP ONLY)
