@@ -258,6 +258,7 @@ Games ported to both SNES and Switch:
 * F-Zero X
 * GoldenEye 007
 * Harvest Moon 64 (JP ONLY)
+* Jet Force Gemini
 * Kirby 64: The Crystal Shards
 * The Legend of Zelda: Ocarina of Time
 * The Legend of Zelda: Majora's Mask
