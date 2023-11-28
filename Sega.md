@@ -119,6 +119,8 @@
 * [Darius II](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * [Herzog Zwei](https://www.nintendo.com/store/products/sega-ages-herzog-zwei-switch/)
 * [The Jungle Book](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
+* [Jurassic Park](https://www.nintendo.com/us/store/products/jurassic-park-classic-games-collection-switch/)
+* [Jurassic Park: Rampage Edition](https://www.nintendo.com/us/store/products/jurassic-park-classic-games-collection-switch/)
 * [The Lion King](https://www.nintendo.com/store/products/disney-classic-games-collection-switch/)
 * [SAGAIA](https://www.nintendo.com/store/products/darius-cozmic-collection-console-switch/)
 * Sonic the Hedgehog
