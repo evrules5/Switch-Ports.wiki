@@ -446,6 +446,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * Fire Emblem: The Binding Blade (JP ONLY)
 * Fire Emblem: The Blazing Blade
 * Golden Sun
+* Golden Sun: The Lost Age
 * Kirby and the Amazing Mirror
 * Kuru Kuru Kururin
 * The Legend of Zelda: The Minish Cap
