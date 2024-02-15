@@ -53,6 +53,7 @@ Games that were ported to both PS1 and Switch:
 * Dokapon Kingdom (Based on Wii version)
 * [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
 * [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/) (Based on the PS3 remaster)
+* [Hitman: Blood Money](https://www.nintendo.com/us/store/products/hitman-blood-money-reprisal-switch/)
 * [Katamary Damacy](https://www.nintendo.com/store/products/katamari-damacy-reroll-switch/)
 * [We Love Katamary](https://www.nintendo.com/store/products/we-love-katamari-reroll-plus-royal-reverie-switch/)
 * [Kingdom Hearts](https://www.nintendo.com/store/products/kingdom-hearts-hd-1-5-plus-2-5-remix-cloud-version-switch/) **(CLOUD VERSION)**
@@ -130,6 +131,7 @@ Games that were ported to both PS2 and Switch:
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
+* Sonic Generations
 * [Tales of Vesperia](https://www.nintendo.com/store/products/tales-of-vesperia-definitive-edition-switch/)
 
 <h3>Playstation Network exclusives</h3>
