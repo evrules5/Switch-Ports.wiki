@@ -1,6 +1,7 @@
 <details>
 <summary><h2>Xbox</h2></summary>
 
+* [Hitman: Blood Money](https://www.nintendo.com/us/store/products/hitman-blood-money-reprisal-switch/)
 * [Star Wars Jedi Knight: Jedi Academy](https://www.nintendo.com/store/products/star-wars-jedi-knight-jedi-academy-switch/)
 * [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
 * [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
@@ -57,12 +58,14 @@ Games that were ported to both Xbox and Switch:
 * [Dark Souls](https://www.nintendo.com/store/products/dark-souls-remastered-switch/)
 * [Dragon’s Dogma](https://www.nintendo.com/store/products/dragons-dogma-dark-arisen-switch/)
 * [The Elder Scrolls V: Skyrim](https://www.nintendo.com/store/products/the-elder-scrolls-v-skyrim-anniversary-edition-switch/)
+* [Hitman: Blood Money](https://www.nintendo.com/us/store/products/hitman-blood-money-reprisal-switch/)
 * [The Last Remnant](https://www.nintendo.com/store/products/the-last-remnant-remastered-switch/)
 * [Ni No Kuni: Wrath of the White Witch](https://www.nintendo.com/store/products/ni-no-kuni-wrath-of-the-white-witch-switch/)
 * [Portal](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
+* Sonic Generations
 * [Tales of Vesperia](https://www.nintendo.com/store/products/tales-of-vesperia-definitive-edition-switch/)
 
 <h3>Xbox Live exclusives</h3>
