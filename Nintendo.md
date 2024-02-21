@@ -53,12 +53,14 @@
 * Pinball
 * Pro Wrestling
 * Punch-Out!!
+* R.C. Pro-Am
 * River City Ransom
 * Route-16 Turbo (JP ONLY)
 * Rygar
 * S.C.A.T.: Special Cybernetic Attack Team (NTSC/PAL ONLY)
 * Shadow of the Ninja (NTSC/PAL ONLY)
 * Smash Ping Pong (JP ONLY)
+* Snake Rattle N Roll
 * Soccer
 * Solomon's Key
 * Star Soldier
@@ -143,6 +145,7 @@
 
 <h3>Nintendo Switch Online</h3>
 
+* Battletoads
 * Bombuzal
 * Brawl Brothers
 * Breath of Fire
@@ -165,6 +168,7 @@
 * Jelly Boy (NTSC/PAL ONLY)
 * Joe & Mac
 * Joe & Mac 2: Lost in the Tropics
+* Killer Instinct
 * Kirby Star Stacker (Kirby no Kirakira Kizzu)
 * Kirby Super Star
 * Kirby's Avalanch (NTSC/PAL ONLY)
@@ -251,6 +255,7 @@ Games ported to both SNES and Switch:
 
 * 1080° Snowboarding
 * Banjo-Kazooie
+* Blast Corps
 * Custom Robo (JP ONLY)
 * Custom Robo V2 (JP ONLY)
 * Dr. Mario 64 (NTSC/PAL ONLY)
@@ -338,6 +343,7 @@ Games that were ported to both Gamecube and Switch:
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
 * Dokapon Kingdom
+* Epic Mickey
 * [Go Vacation](https://www.nintendo.com/store/products/go-vacation-switch/)
 * [Kirby's Return to Dreamland](https://www.nintendo.com/store/products/kirbys-return-to-dream-land-deluxe-switch/)
 * [Klonoa](https://www.nintendo.com/store/products/klonoa-phantasy-reverie-series-switch/)
