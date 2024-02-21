@@ -2,6 +2,8 @@
 <summary><h2>Xbox</h2></summary>
 
 * [Hitman: Blood Money](https://www.nintendo.com/us/store/products/hitman-blood-money-reprisal-switch/)
+* [Star Wars Battlefront](https://www.nintendo.com/us/store/products/star-wars-battlefront-classic-collection-switch/)
+* [Star Wars Battlefront II](https://www.nintendo.com/us/store/products/star-wars-battlefront-classic-collection-switch/)
 * [Star Wars Jedi Knight: Jedi Academy](https://www.nintendo.com/store/products/star-wars-jedi-knight-jedi-academy-switch/)
 * [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
 * [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
