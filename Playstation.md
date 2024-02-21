@@ -66,6 +66,8 @@ Games that were ported to both PS1 and Switch:
 * [Metal Gear Solid 3: Snake Eater](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
 * [Okami](https://www.nintendo.com/store/products/okami-hd-switch/)
 * [Romancing SaGa - Minstrel Song](https://www.nintendo.com/store/products/romancing-saga-minstrel-song-remastered-switch/)
+* [Star Wars Battlefront](https://www.nintendo.com/us/store/products/star-wars-battlefront-classic-collection-switch/)
+* [Star Wars Battlefront II](https://www.nintendo.com/us/store/products/star-wars-battlefront-classic-collection-switch/)
 * [Ty the Tasmanian Tiger](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-hd-switch/)
 * [Ty the Tasmanian Tiger 2](https://www.nintendo.com/store/products/ty-the-tasmanian-tiger-2-bush-rescue-hd-switch/)
 
@@ -161,6 +163,8 @@ Games ported to both PS3 and Switch:
 
 <details>
 <summary><h2>Playstation Portable</h2></summary>
+
+* [Star Wars Battlefront II](https://www.nintendo.com/us/store/products/star-wars-battlefront-classic-collection-switch/)
 
 </details>
 
