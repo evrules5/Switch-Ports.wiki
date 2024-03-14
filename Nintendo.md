@@ -405,6 +405,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * Blaster Master: Enemy Below
 * BurgerTime Deluxe
 * Castlevania Legends
+* Dr. Mario
 * Game & Watch Gallery 3
 * Gargoyle’s Quest
 * Kaeru no Tame ni Kane wa Naru (JP ONLY)
@@ -414,6 +415,8 @@ NOTE: The below handhelds currently do not have in depth lists
 * The Legend of Zelda: Link’s Awakening DX
 * The Legend of Zelda: Oracle of Ages
 * The Legend of Zelda: Oracle of Seasons
+* Mario Golf
+* Mario Tennis
 * Metroid II: Return of Samus
 * Pokémon Trading Card Game
 * Quest for Camelot
