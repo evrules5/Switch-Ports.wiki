@@ -133,6 +133,7 @@ Games that were ported to both PS2 and Switch:
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
+* [Runner2](https://www.nintendo.com/us/store/products/bit-trip-presents-runner2-future-legend-of-rhythm-alien-switch/)
 * Sonic Generations
 * [Tales of Vesperia](https://www.nintendo.com/store/products/tales-of-vesperia-definitive-edition-switch/)
 
@@ -172,10 +173,17 @@ Games ported to both PS3 and Switch:
 <summary><h2>Playstation Vita</h2></summary>
 
 * [Lego Jurassic World](https://www.nintendo.com/store/products/lego-jurassic-world-switch/)
+* [Runner2](https://www.nintendo.com/us/store/products/bit-trip-presents-runner2-future-legend-of-rhythm-alien-switch/)
 * [SaGa: Scarlet Grace](https://www.nintendo.com/store/products/saga-scarlet-grace-ambitions-switch/)
 
 Games ported to both Vita and Switch:
 * [A Boy and His Blob](https://www.nintendo.com/store/products/a-boy-and-his-blob-switch/)
+* [Bit.Trip Beat](https://www.nintendo.com/us/store/products/bittrip-beat-switch/)
+* [Bit.Trip Core](https://www.nintendo.com/us/store/products/bittrip-core-switch/)
+* [Bit.Trip Void](https://www.nintendo.com/us/store/products/bittrip-void-switch/)
+* [Bit.Trip Runner](https://www.nintendo.com/us/store/products/bittrip-runner-switch/)
+* [Bit.Trip Fate](https://www.nintendo.com/us/store/products/bittrip-fate-switch/)
+* [Bit.Trip Flux](https://www.nintendo.com/us/store/products/bittrip-flux-switch/)
 * [Final Fantasy X](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 * [Final Fantasy X-2](https://www.nintendo.com/store/products/final-fantasy-x-x-2-hd-remaster-switch/)
 * [Lego Harry Potter: Years 5-7](https://www.nintendo.com/store/products/lego-harry-potter-collection-switch/)
