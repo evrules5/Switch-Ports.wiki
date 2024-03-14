@@ -359,6 +359,12 @@ Games that were ported to both Gamecube and Switch:
 
 <h3>WiiWare</h3
 
+* [Bit.Trip Beat](https://www.nintendo.com/us/store/products/bittrip-beat-switch/)
+* [Bit.Trip Core](https://www.nintendo.com/us/store/products/bittrip-core-switch/)
+* [Bit.Trip Void](https://www.nintendo.com/us/store/products/bittrip-void-switch/)
+* [Bit.Trip Runner](https://www.nintendo.com/us/store/products/bittrip-runner-switch/)
+* [Bit.Trip Fate](https://www.nintendo.com/us/store/products/bittrip-fate-switch/)
+* [Bit.Trip Flux](https://www.nintendo.com/us/store/products/bittrip-flux-switch/)
 * [Mega Man 9](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 * [Mega Man 10](https://www.nintendo.com/store/products/mega-man-legacy-collection-2-switch/)
 
@@ -390,6 +396,7 @@ Games that were ported to both Wii and Switch:
 * [Pikmin 3](https://www.nintendo.com/store/products/pikmin-3-deluxe-switch/)
 * [The Pinball Arcade](https://www.nintendo.com/store/products/the-pinball-arcade-switch/)
 * [Pokken Tournament](https://www.nintendo.com/store/products/pokken-tournament-dx-switch/)
+* [Runner2](https://www.nintendo.com/us/store/products/bit-trip-presents-runner2-future-legend-of-rhythm-alien-switch/)
 * [Super Mario 3D World](https://www.nintendo.com/store/products/super-mario-3d-world-plus-bowsers-fury-switch/)
 * [Tokyo Mirage Sessions ♯FE](https://www.nintendo.com/store/products/tokyo-mirage-sessions-fe-encore-switch/)
 * [The Wonderful 101](https://www.nintendo.com/store/products/the-wonderful-101-remastered-switch/)
@@ -513,6 +520,12 @@ NOTE: The below handhelds currently do not have in depth lists
 
 Games ported to both 3DS and Switch:
 
+* [Bit.Trip Beat](https://www.nintendo.com/us/store/products/bittrip-beat-switch/)
+* [Bit.Trip Core](https://www.nintendo.com/us/store/products/bittrip-core-switch/)
+* [Bit.Trip Void](https://www.nintendo.com/us/store/products/bittrip-void-switch/)
+* [Bit.Trip Runner](https://www.nintendo.com/us/store/products/bittrip-runner-switch/)
+* [Bit.Trip Fate](https://www.nintendo.com/us/store/products/bittrip-fate-switch/)
+* [Bit.Trip Flux](https://www.nintendo.com/us/store/products/bittrip-flux-switch/)
 * [Captain Toad: Treasure Tracker](https://www.nintendo.com/store/products/captain-toad-treasure-tracker-switch/)
 * [Metal Gear Solid 3: Snake Eater](https://www.nintendo.com/store/products/metal-gear-solid-master-collection-vol-1-switch/)
 
