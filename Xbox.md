@@ -67,6 +67,7 @@ Games that were ported to both Xbox and Switch:
 * [Portal 2](https://www.nintendo.com/store/products/portal-companion-collection-switch/)
 * [Resident Evil 5](https://www.nintendo.com/store/products/resident-evil-5-switch/)
 * [Resident Evil 6](https://www.nintendo.com/store/products/resident-evil-6-switch/)
+* [Runner2](https://www.nintendo.com/us/store/products/bit-trip-presents-runner2-future-legend-of-rhythm-alien-switch/)
 * Sonic Generations
 * [Tales of Vesperia](https://www.nintendo.com/store/products/tales-of-vesperia-definitive-edition-switch/)
 
