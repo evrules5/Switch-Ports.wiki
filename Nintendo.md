@@ -424,6 +424,11 @@ NOTE: The below handhelds currently do not have in depth lists
 * The Legend of Zelda: Oracle of Seasons
 * Mario Golf
 * Mario Tennis
+* Mega Man: The Wily Wars
+* Mega Man II
+* Mega Man III
+* Mega Man IV
+* Mega Man V
 * Metroid II: Return of Samus
 * Pokémon Trading Card Game
 * Quest for Camelot
