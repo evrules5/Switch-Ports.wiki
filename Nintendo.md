@@ -53,14 +53,14 @@
 * Pinball
 * Pro Wrestling
 * Punch-Out!!
-* R.C. Pro-Am
+* R.C. Pro-Am (NTSC/PAL ONLY)
 * River City Ransom
 * Route-16 Turbo (JP ONLY)
 * Rygar
 * S.C.A.T.: Special Cybernetic Attack Team (NTSC/PAL ONLY)
 * Shadow of the Ninja (NTSC/PAL ONLY)
 * Smash Ping Pong (JP ONLY)
-* Snake Rattle N Roll
+* Snake Rattle N Roll (NTSC/PAL ONLY)
 * Soccer
 * Solomon's Key
 * Star Soldier
@@ -145,7 +145,7 @@
 
 <h3>Nintendo Switch Online</h3>
 
-* Battletoads
+* Battletoads in Battlemaniacs
 * Bombuzal
 * Brawl Brothers
 * Breath of Fire
@@ -168,7 +168,7 @@
 * Jelly Boy (NTSC/PAL ONLY)
 * Joe & Mac
 * Joe & Mac 2: Lost in the Tropics
-* Killer Instinct
+* Killer Instinct (NTSC/PAL ONLY)
 * Kirby Star Stacker (Kirby no Kirakira Kizzu)
 * Kirby Super Star
 * Kirby's Avalanch (NTSC/PAL ONLY)
@@ -178,6 +178,7 @@
 * The Legend of Zelda: A Link to the Past
 * Magical Drop II
 * Mario's Super Picross
+* Marvelous: Mōhitotsu no Takarajima (JP ONLY)
 * Natsume Championship Wrestling (NTSC/PAL ONLY)
 * Operation Logic Bomb (NTSC/PAL ONLY)
 * Panel de Pon/Tetris Attack
@@ -207,12 +208,14 @@
 * Super Metroid
 * Super Punch-Out!!
 * Super Puyo Puyo 2
+* Super R-Type
 * Super Soccer
 * Super Tennis
 * Super Valis IV (NTSC/PAL ONLY)
 * Tuff E Nuff
 * Umihara Kawase (JP ONLY)
 * Wild Guns
+* Wrecking Crew ‘98
 
 <h3>Available outside Nintendo Switch Online</h3>
 
@@ -260,9 +263,11 @@ Games ported to both SNES and Switch:
 * Custom Robo V2 (JP ONLY)
 * Dr. Mario 64 (NTSC/PAL ONLY)
 * Excitebike 64
+* Extreme G (NTSC/PAL ONLY)
 * F-Zero X
 * GoldenEye 007
 * Harvest Moon 64 (JP ONLY)
+* Iggy’s Wrecking Balls (NTSC/PAL ONLY)
 * Jet Force Gemini
 * Kirby 64: The Crystal Shards
 * The Legend of Zelda: Ocarina of Time
@@ -402,13 +407,14 @@ Games that were ported to both Wii and Switch:
 * [The Wonderful 101](https://www.nintendo.com/store/products/the-wonderful-101-remastered-switch/)
 </details>
 
-NOTE: The below handhelds currently do not have in depth lists
 <details>
 <summary><h2>Gameboy/Gameboy Colour</h2></summary>
 
 <h3>Nintendo Switch Online</h3>
 
+* Alleyway
 * Alone in the Dark (NTSC/PAL ONLY)
+* Baseball
 * Blaster Master: Enemy Below
 * BurgerTime Deluxe
 * Castlevania Legends
@@ -432,6 +438,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * Metroid II: Return of Samus
 * Pokémon Trading Card Game
 * Quest for Camelot
+* Super Mario Land
 * Super Mario Land 2: The Six Golden Coins
 * Tetris
 * Wario Land 3
@@ -474,6 +481,7 @@ NOTE: The below handhelds currently do not have in depth lists
 * Mario & Luigi: Superstar Saga
 * Mario Kart: Super Circuit
 * Metroid Fusion
+* Mother 3 (JP ONLY)
 * Super Mario Advance: Super Mario Bros. 2
 * Super Mario Advance 2: Super Mario World
 * Super Mario Advance 3: Yoshi’s Island
