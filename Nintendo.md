@@ -107,6 +107,9 @@
 * [Downtown Nekketsu March Super-Awesome Field Day!](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Downtown Nekketsu Story](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Downtown Special Kunio-kun's Historical Period Drama!](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
+* Dragon Quest
+* Dragon Quest II
+* Dragon Quest III
 * [Go-Go! Nekketsu Hockey Club Slip-and-Slide Madness](https://www.nintendo.com/store/products/double-dragon-and-kunio-kun-retro-brawler-bundle-switch/)
 * [Guerrilla War](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
 * [Ikari Warriors](https://www.nintendo.com/store/products/snk-40th-anniversary-collection-switch/)
@@ -279,6 +282,7 @@ Games ported to both SNES and Switch:
 * Mario Party 3
 * Mario Tennis
 * Paper Mario
+* Perfect Dark
 * Pilotwings 64
 * Pokémon Puzzle League (NTSC/PAL ONLY)
 * Pokémon Snap
@@ -287,6 +291,7 @@ Games ported to both SNES and Switch:
 * Sin and Punishment
 * Star Fox 64
 * Super Mario 64
+* Turok
 * Wave Race 64
 * WinBack
 * Yoshi's Story
@@ -348,6 +353,7 @@ Games that were ported to both Gamecube and Switch:
 * [De Blob](https://www.nintendo.com/store/products/de-blob-switch/)
 * [De Blob 2](https://www.nintendo.com/store/products/de-blob-2-switch/)
 * Dokapon Kingdom
+* Donkey Kong Country Returns
 * Epic Mickey
 * [Go Vacation](https://www.nintendo.com/store/products/go-vacation-switch/)
 * [Kirby's Return to Dreamland](https://www.nintendo.com/store/products/kirbys-return-to-dream-land-deluxe-switch/)
@@ -477,10 +483,12 @@ Games that were ported to both Wii and Switch:
 * Golden Sun: The Lost Age
 * Kirby and the Amazing Mirror
 * Kuru Kuru Kururin
+* The Legend of Zelda: A Link to the Past and Four Swords
 * The Legend of Zelda: The Minish Cap
 * Mario & Luigi: Superstar Saga
 * Mario Kart: Super Circuit
 * Metroid Fusion
+* Metroid Zero Mission
 * Mother 3 (JP ONLY)
 * Super Mario Advance: Super Mario Bros. 2
 * Super Mario Advance 2: Super Mario World
@@ -510,6 +518,8 @@ Games that were ported to both Wii and Switch:
 <details>
 <summary><h2>DS</h2></summary>
 
+* [Ace Attorney Investigations: Miles Edgeworth](https://www.nintendo.com/us/store/products/ace-attorney-investigations-collection-switch/)
+* [Ace Attorney Investigations 2: Prosecutors’s Gambit](https://www.nintendo.com/us/store/products/ace-attorney-investigations-collection-switch/)
 * [Another Code: Two Memories](https://www.nintendo.com/store/products/another-code-recollection-switch/)
 * [Etrian Odyssey](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
 * [Etrian Odyssey II: Heroes of Lagaard](https://www.nintendo.com/store/products/etrian-odyssey-origins-collection-switch/)
